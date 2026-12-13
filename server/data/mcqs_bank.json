@@ -1,0 +1,2170 @@
+[
+  {
+    "id": "mcq_itihas_01",
+    "chapterId": "itihas",
+    "topicHi": "प्राचीन सभ्यताएँ",
+    "topicEn": "Ancient Civilizations",
+    "questionHi": "कालीबंगा सभ्यता की खोज सर्वप्रथम 1952 ई. में किस पुरातत्वविद् ने की थी?",
+    "questionEn": "Which archaeologist first discovered the Kalibanga civilization in 1952 CE?",
+    "optionsHi": [
+      "अमलानंद घोष",
+      "बी.बी. लाल",
+      "बी.के. थापर",
+      "रतनचंद्र अग्रवाल"
+    ],
+    "optionsEn": [
+      "Amlanand Ghosh",
+      "B.B. Lal",
+      "B.K. Thapar",
+      "Ratanchandra Agrawal"
+    ],
+    "correctIndex": 0,
+    "explanationHi": "कालीबंगा (हनुमानगढ़, घग्घर नदी के तट पर) की खोज 1952 में अमलानंद घोष ने की थी। बाद में 1961–69 में बी.बी. लाल और बी.के. थापर ने इसका उत्खनन किया।",
+    "explanationEn": "Kalibanga (Hanumangarh, on the banks of the Ghaggar river) was discovered in 1952 by Amlanand Ghosh. Later, B.B. Lal and B.K. Thapar conducted excavations between 1961 and 1969.",
+    "importantFactHi": "कालीबंगा से विश्व के प्राचीनतम जुते हुए खेत के प्रमाण और सात अग्निवेदिकाएँ प्राप्त हुई हैं।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "राजस्थान हिंदी ग्रंथ अकादमी — राजस्थान का इतिहास",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "6a566e0d44dfd9c37e9b9927ac37558db15cc22de6c3136a2667cec760676670"
+  },
+  {
+    "id": "mcq_itihas_02",
+    "chapterId": "itihas",
+    "topicHi": "प्राचीन सभ्यताएँ",
+    "topicEn": "Ancient Civilizations",
+    "questionHi": "ताम्रयुगीन संस्कृति की जननी किस पुरातात्विक स्थल को कहा जाता है?",
+    "questionEn": "Which archaeological site is called the mother of Copper Age cultures in India?",
+    "optionsHi": [
+      "आहड़",
+      "गणेश्वर",
+      "बालाथल",
+      "बैराठ"
+    ],
+    "optionsEn": [
+      "Ahar",
+      "Ganeshwar",
+      "Balathal",
+      "Bairat"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "सीकर जिले (वर्तमान नीमकाथाना क्षेत्र) में कांतली नदी के उद्गम पर स्थित गणेश्वर सभ्यता (लगभग 2800 ई.पू.) को भारत में ताम्रयुगीन सभ्यताओं की जननी कहा जाता है।",
+    "explanationEn": "Ganeshwar civilization (c. 2800 BCE), located at the origin of the Kantli river, is regarded as the mother of Copper Age civilizations in India.",
+    "importantFactHi": "गणेश्वर से 99% शुद्ध तांबे के उपकरण तथा पत्थर के बांध के साक्ष्य मिले हैं।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RSSB CET",
+      "Rajasthan Police",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "RBSE कक्षा 10 राजस्थान का इतिहास एवं संस्कृति",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "37288f3a1f789a62edb7056216a971d6b06bcebc1cd2d451054111232c3de4f0"
+  },
+  {
+    "id": "mcq_itihas_03",
+    "chapterId": "itihas",
+    "topicHi": "मेवाड़ राजवंश",
+    "topicEn": "Mewar Dynasty",
+    "questionHi": "हल्दीघाटी के युद्ध (18 जून 1576) को अबुल फजल ने किस नाम से वर्णित किया है?",
+    "questionEn": "By what name did Abul Fazl describe the Battle of Haldighati (18 June 1576)?",
+    "optionsHi": [
+      "गोगुंदा का युद्ध",
+      "खमनोर का युद्ध",
+      "मेवाड़ की थर्मोपोली",
+      "बादशाह बाग का युद्ध"
+    ],
+    "optionsEn": [
+      "Battle of Gogunda",
+      "Battle of Khamnor",
+      "Thermopylae of Mewar",
+      "Battle of Badshah Bagh"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "अबुल फजल ने हल्दीघाटी युद्ध को \"खमनोर का युद्ध\", बदायूंनी ने \"गोगुंदा का युद्ध\" और कर्नल जेम्स टॉड ने \"मेवाड़ की थर्मोपोली\" कहा है।",
+    "explanationEn": "Abul Fazl called it the Battle of Khamnor, Badauni called it the Battle of Gogunda, and Col. James Tod termed it the Thermopylae of Mewar.",
+    "importantFactHi": "हल्दीघाटी युद्ध को हाथियों का युद्ध भी कहा जाता है (लूणा, रामप्रसाद, मर्दाना, गजमुक्ता)।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "Patwar",
+      "Grade 3 Teacher"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "डॉ. गोपीनाथ शर्मा — राजस्थान का इतिहास",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "03290e6eb8ea37bc04c452928ad5b5294a3b6cf48eaeada31c953d18e49a37c6"
+  },
+  {
+    "id": "mcq_itihas_04",
+    "chapterId": "itihas",
+    "topicHi": "मारवाड़ राजवंश",
+    "topicEn": "Marwar Dynasty",
+    "questionHi": "मारवाड़ के किस शासक को \"हशमत वाला राजा\" तथा \"52 युद्धों का विजेता\" कहा जाता है?",
+    "questionEn": "Which ruler of Marwar is known as \"Hashmat Wala Raja\" and \"victor of 52 battles\"?",
+    "optionsHi": [
+      "राव जोधा",
+      "राव मालदेव",
+      "राव चंद्रसेन",
+      "महाराजा जसवंत सिंह"
+    ],
+    "optionsEn": [
+      "Rao Jodha",
+      "Rao Maldev",
+      "Rao Chandrasen",
+      "Maharaja Jaswant Singh"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "फारसी इतिहासकारों (विशेषकर फरिश्ता और निजामुद्दीन अहमद) ने राव मालदेव राठौड़ (1531–1562 ई.) को \"हशमत वाला राजा\" (वैभवशाली शासक) कहा है। उन्होंने 52 युद्ध और 58 परगने जीते थे।",
+    "explanationEn": "Persian chroniclers called Rao Maldev Rathore (1531–1562 CE) \"Hashmat Wala Raja\"; he is credited with winning 52 battles.",
+    "importantFactHi": "मालदेव के प्रसिद्ध सेनानायक जैता और कूंपा 1544 ई. के गिरी-सुमेल युद्ध में वीरगति को प्राप्त हुए।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RPSC 1st Grade",
+      "RSSB CET"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान हिंदी ग्रंथ अकादमी",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "b86dfc4374aaa622a3b7b4b5e1b0a2c5f15653f3f9966558ef5e57eacfb55d60"
+  },
+  {
+    "id": "mcq_itihas_05",
+    "chapterId": "itihas",
+    "topicHi": "1857 की क्रांति",
+    "topicEn": "Revolt of 1857",
+    "questionHi": "राजस्थान में 1857 की क्रांति का प्रारंभ 28 मई 1857 को किस सैनिक छावनी से हुआ?",
+    "questionEn": "From which military cantonment did the Revolt of 1857 begin in Rajasthan on 28 May 1857?",
+    "optionsHi": [
+      "नीमच",
+      "नसीराबाद",
+      "एरिनपुरा",
+      "देवली"
+    ],
+    "optionsEn": [
+      "Neemuch",
+      "Nasirabad",
+      "Erinpura",
+      "Deoli"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "राजस्थान में 1857 की क्रांति की शुरुआत 28 मई 1857 को नसीराबाद छावनी (अजमेर) में 15वीं बंगाल नेटिव इन्फैंट्री के सैनिकों द्वारा की गई।",
+    "explanationEn": "The 1857 uprising in Rajasthan began on 28 May 1857 at Nasirabad Cantonment (Ajmer) by soldiers of the 15th Bengal Native Infantry.",
+    "importantFactHi": "उस समय राजस्थान के AGG (Agent to the Governor General) जॉर्ज पैट्रिक लॉरेंस थे।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "Rajasthan Police",
+      "Patwar",
+      "RSSB CET",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "RBSE कक्षा 9 स्वतंत्रता आंदोलन एवं शौर्य परंपरा",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "b4ba8ea41a34a9d57497e05fd2878d99a12097ea8d08ff0009f98a864146f3c9"
+  },
+  {
+    "id": "mcq_itihas_06",
+    "chapterId": "itihas",
+    "topicHi": "1857 की क्रांति",
+    "topicEn": "Revolt of 1857",
+    "questionHi": "आऊवा के ठाकुर कुशाल सिंह चांपावत ने चेलावास के युद्ध (18 सितम्बर 1857) में किस पॉलिटिकल एजेंट का सिर काटकर किले के द्वार पर लटकाया था?",
+    "questionEn": "Which Political Agent was defeated and beheaded at the Battle of Chelawas (18 Sept 1857) by Thakur Kushal Singh of Auwa?",
+    "optionsHi": [
+      "मेजर बर्टन",
+      "मॉक मेसन",
+      "मेजर शावर्स",
+      "कप्तान हीथकोट"
+    ],
+    "optionsEn": [
+      "Major Burton",
+      "Monck Mason",
+      "Major Showers",
+      "Captain Heathcote"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "चेलावास के युद्ध (जिसे \"काले-गोरे का युद्ध\" भी कहा जाता है) में जोधपुर के पॉलिटिकल एजेंट मॉक मेसन मारे गए और उनका सिर आऊवा के किले के दरवाजे पर लटकाया गया।",
+    "explanationEn": "In the Battle of Chelawas (known as the Battle of Blacks and Whites), Jodhpur Political Agent Monck Mason was killed.",
+    "importantFactHi": "कुशाल सिंह की कुलदेवी सुगाली माता (10 सिर व 54 हाथ वाली देवी) थीं।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान हिंदी ग्रंथ अकादमी",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "5853beffe234c2e49ef00dbc7dc7ab5a4d519f5517c03f4fc740c65031734f95"
+  },
+  {
+    "id": "mcq_itihas_07",
+    "chapterId": "itihas",
+    "topicHi": "किसान आंदोलन",
+    "topicEn": "Peasant Movements",
+    "questionHi": "बिजौलिया किसान आंदोलन में \"उपरमाल पंच बोर्ड\" की स्थापना 1917 ई. में हरियाली अमावस्या के दिन किसने की थी?",
+    "questionEn": "Who founded the \"Uparamal Panch Board\" in 1917 CE on Hariyali Amavasya during the Bijolia Peasant Movement?",
+    "optionsHi": [
+      "साधु सीताराम दास",
+      "विजय सिंह पथिक",
+      "माणिक्यलाल वर्मा",
+      "रामनारायण चौधरी"
+    ],
+    "optionsEn": [
+      "Sadhu Sitaram Das",
+      "Vijay Singh Pathik",
+      "Manikyalal Verma",
+      "Ramnarayan Chaudhary"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "विजय सिंह पथिक (मूल नाम भूप सिंह) ने 1917 में बैरीसाल गाँव में \"उपरमाल पंच बोर्ड\" की स्थापना की और मन्ना पटेल को इसका सरपंच बनाया।",
+    "explanationEn": "Vijay Singh Pathik founded the Uparamal Panch Board in 1917 with Manna Patel as its Sarpanch.",
+    "importantFactHi": "बिजौलिया आंदोलन (1897–1941) भारत का सबसे लंबा (44 वर्ष) और पूर्णतः अहिंसक किसान आंदोलन था।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RPSC 1st Grade",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "RBSE कक्षा 10 राजस्थान इतिहास",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "b9d2d6e182533df6356945bdd22da99501e6510b482e7f1ea76c0a28845fbe2c"
+  },
+  {
+    "id": "mcq_itihas_08",
+    "chapterId": "itihas",
+    "topicHi": "प्रजामंडल आंदोलन",
+    "topicEn": "Praja Mandal Movement",
+    "questionHi": "राजस्थान में स्थापित होने वाला प्रथम प्रजामंडल कौन-सा था?",
+    "questionEn": "Which was the first Praja Mandal established in Rajasthan?",
+    "optionsHi": [
+      "मारवाड़ प्रजामंडल",
+      "मेवाड़ प्रजामंडल",
+      "जयपुर प्रजामंडल",
+      "बीकानेर प्रजामंडल"
+    ],
+    "optionsEn": [
+      "Marwar Praja Mandal",
+      "Mewar Praja Mandal",
+      "Jaipur Praja Mandal",
+      "Bikaner Praja Mandal"
+    ],
+    "correctIndex": 2,
+    "explanationHi": "जयपुर प्रजामंडल की स्थापना 1931 ई. में कर्पूरचंद पाटनी और जमनालाल बजाज के प्रयासों से हुई। 1936–37 में हीरालाल शास्त्री के नेतृत्व में इसका पुनर्गठन हुआ।",
+    "explanationEn": "Jaipur Praja Mandal was established in 1931 CE by Karpoorchand Patni and Jamnalal Bajaj, making it the first Praja Mandal in Rajasthan.",
+    "importantFactHi": "बीकानेर प्रजामंडल की स्थापना मघाराम वैद्य द्वारा राजस्थान से बाहर (कलकत्ता, 1936) में की गई थी।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RSSB CET",
+      "Patwar",
+      "Rajasthan Police"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान हिंदी ग्रंथ अकादमी",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "26f2cacb11f3a42461410730f7d5da26f422ca53ff938af424c84fc62795d8b8"
+  },
+  {
+    "id": "mcq_itihas_09",
+    "chapterId": "itihas",
+    "topicHi": "राजस्थान का एकीकरण",
+    "topicEn": "Integration of Rajasthan",
+    "questionHi": "मत्स्य संघ (प्रथम चरण, 18 मार्च 1948) का नामकरण किसके सुझाव पर किया गया था?",
+    "questionEn": "On whose suggestion was the first phase of integration named \"Matsya Union\" on 18 March 1948?",
+    "optionsHi": [
+      "सरदार वल्लभभाई पटेल",
+      "के.एम. मुंशी",
+      "वी.पी. मेनन",
+      "एन.वी. गाडगिल"
+    ],
+    "optionsEn": [
+      "Sardar Vallabhbhai Patel",
+      "K.M. Munshi",
+      "V.P. Menon",
+      "N.V. Gadgil"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "अलवर, भरतपुर, धौलपुर और करौली रियासतों को मिलाकर बने प्रथम चरण का नाम के.एम. मुंशी के सुझाव पर \"मत्स्य संघ\" रखा गया। इसके राजप्रमुख धौलपुर के उदयभान सिंह थे।",
+    "explanationEn": "The Matsya Union (Alwar, Bharatpur, Dholpur, Karauli) was named on the suggestion of K.M. Munshi; Maharaja Udaybhan Singh of Dholpur became its Rajpramukh.",
+    "importantFactHi": "राजस्थान का एकीकरण 7 चरणों में 8 वर्ष, 7 माह और 14 दिन में पूर्ण हुआ (1 नवंबर 1956)।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Grade 3 Teacher"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "RBSE राजस्थान अध्ययन",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "18f851a6c80f2174ebc43ccb32130b7db4610450a302b2210b66f2d7e44543c1"
+  },
+  {
+    "id": "mcq_itihas_10",
+    "chapterId": "itihas",
+    "topicHi": "प्रमुख युद्ध व संधियाँ",
+    "topicEn": "Major Battles & Treaties",
+    "questionHi": "खानवा के युद्ध (17 मार्च 1527) में राणा सांगा के घायल होने पर किसने उनका राजचिह्न धारण कर युद्ध जारी रखा?",
+    "questionEn": "Who wore Rana Sanga’s royal insignia and continued fighting when Rana Sanga was wounded in the Battle of Khanwa (17 March 1527)?",
+    "optionsHi": [
+      "झाला मान",
+      "झाला अज्जा",
+      "राव मालदेव",
+      "हसन खां मेवाती"
+    ],
+    "optionsEn": [
+      "Jhala Man",
+      "Jhala Ajja",
+      "Rao Maldev",
+      "Hasan Khan Mewati"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "खानवा युद्ध में राणा सांगा के मूर्छित होने पर बड़ी सादड़ी के झाला अज्जा ने राजचिह्न धारण किया। (नोट: हल्दीघाटी युद्ध में महाराणा प्रताप का राजचिह्न झाला बीदा/मान ने धारण किया था।)",
+    "explanationEn": "Jhala Ajja of Bari Sadri assumed Rana Sanga’s royal insignia at Khanwa (whereas Jhala Bida/Man did so for Maharana Pratap at Haldighati).",
+    "importantFactHi": "खानवा युद्ध से पूर्व राणा सांगा ने \"पाती पेरवन\" प्रथा के तहत राजपूताने के सभी शासकों को एकजुट किया था।",
+    "difficulty": "hard",
+    "examRelevance": [
+      "RPSC RAS",
+      "RPSC 1st Grade"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "डॉ. दशरथ शर्मा / गोपीनाथ शर्मा",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "89b1b10cac101fe5092f99bda582f36d1f19a5b526356444e0fe95e39eaf5944"
+  },
+  {
+    "id": "mcq_bhugol_01",
+    "chapterId": "bhugol",
+    "topicHi": "स्थिति एवं विस्तार",
+    "topicEn": "Location & Extent",
+    "questionHi": "राजस्थान की अंतर्राष्ट्रीय सीमा (रेडक्लिफ रेखा) की कुल लंबाई कितनी है?",
+    "questionEn": "What is the total length of Rajasthan’s international border (Radcliffe Line)?",
+    "optionsHi": [
+      "1070 किमी",
+      "4850 किमी",
+      "5920 किमी",
+      "826 किमी"
+    ],
+    "optionsEn": [
+      "1070 km",
+      "4850 km",
+      "5920 km",
+      "826 km"
+    ],
+    "correctIndex": 0,
+    "explanationHi": "राजस्थान की कुल स्थलीय सीमा 5920 किमी है, जिसमें से 1070 किमी अंतर्राष्ट्रीय सीमा (पाकिस्तान के साथ, हिंदूमलकोट श्रीगंगानगर से बाखासर बाड़मेर तक) और 4850 किमी अंतर्राज्यीय सीमा है।",
+    "explanationEn": "Out of Rajasthan’s 5920 km land border, 1070 km is the international border with Pakistan (Radcliffe Line) and 4850 km is inter-state.",
+    "importantFactHi": "राजस्थान की उत्तर-दक्षिण लंबाई 826 किमी तथा पूर्व-पश्चिम चौड़ाई 869 किमी है।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RSSB CET",
+      "Patwar",
+      "Rajasthan Police",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "डॉ. हरि मोहन सक्सेना — राजस्थान का भूगोल",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "e4ba5f7e1edec4eb684aa5451557c750d903d85aacf97c09f341456d1d61443f"
+  },
+  {
+    "id": "mcq_bhugol_02",
+    "chapterId": "bhugol",
+    "topicHi": "संभागीय व्यवस्था",
+    "topicEn": "Administrative Divisions",
+    "questionHi": "राजस्थान में संभागीय व्यवस्था को 1962 में समाप्त करने के बाद 26 जनवरी 1987 को किस मुख्यमंत्री ने पुनः प्रारम्भ किया?",
+    "questionEn": "After the abolition of the divisional system in 1962, which Chief Minister restarted it on 26 January 1987?",
+    "optionsHi": [
+      "मोहनलाल सुखाड़िया",
+      "हरिदेव जोशी",
+      "भैरोंसिंह शेखावत",
+      "वसुंधरा राजे"
+    ],
+    "optionsEn": [
+      "Mohanlal Sukhadia",
+      "Haridev Joshi",
+      "Bhairon Singh Shekhawat",
+      "Vasundhara Raje"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "अप्रैल 1962 में मोहनलाल सुखाड़िया ने संभागीय व्यवस्था समाप्त की थी, जिसे 26 जनवरी 1987 को हरिदेव जोशी ने पुनः प्रारम्भ कर अजमेर को 6वाँ संभाग बनाया।",
+    "explanationEn": "Mohanlal Sukhadia abolished the divisional system in April 1962; Haridev Joshi restored it on 26 Jan 1987 and created Ajmer as the 6th division.",
+    "importantFactHi": "4 जून 2005 को भरतपुर को राजस्थान का 7वाँ संभाग बनाया गया।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान हिंदी ग्रंथ अकादमी — भूगोल",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "f5cfb6e29288eaa3ab455294a752db959f2fa7232d443e6cd43aa33bf841fde5"
+  },
+  {
+    "id": "mcq_bhugol_03",
+    "chapterId": "bhugol",
+    "topicHi": "भौतिक प्रदेश",
+    "topicEn": "Physiographic Regions",
+    "questionHi": "अरावली पर्वतमाला की प्रमुख चोटियों का ऊँचाई के आधार पर सही अवरोही (घटता) क्रम कौन-सा है?",
+    "questionEn": "Which is the correct descending order of Aravalli peaks by elevation?",
+    "optionsHi": [
+      "गुरुशिखर - सेर - देलवाड़ा - जरगा",
+      "गुरुशिखर - जरगा - सेर - अचलगढ़",
+      "सेर - गुरुशिखर - देलवाड़ा - रघुनाथगढ़",
+      "गुरुशिखर - अचलगढ़ - सेर - कुंभलगढ़"
+    ],
+    "optionsEn": [
+      "Guru Shikhar - Ser - Delwara - Jarga",
+      "Guru Shikhar - Jarga - Ser - Achalgarh",
+      "Ser - Guru Shikhar - Delwara - Raghunathgarh",
+      "Guru Shikhar - Achalgarh - Ser - Kumbhalgarh"
+    ],
+    "correctIndex": 0,
+    "explanationHi": "अवरोही क्रम: गुरुशिखर (1722 मी., सिरोही), सेर (1597 मी., सिरोही), देलवाड़ा (1442 मी., सिरोही), जरगा (1431 मी., उदयपुर), अचलगढ़ (1380 मी., सिरोही)।",
+    "explanationEn": "Descending elevation: Guru Shikhar (1722m), Ser (1597m), Delwara (1442m), Jarga (1431m), Achalgarh (1380m).",
+    "importantFactHi": "कर्नल जेम्स टॉड ने गुरुशिखर को \"संतों का शिखर\" कहा है।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "Patwar",
+      "RSSB CET",
+      "Grade 3 Teacher"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "डॉ. हरि मोहन सक्सेना — राजस्थान का भूगोल",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "0c184feaa43e68b5730591f3cf021cff8b1f2c52c09bb5e5c682632d2cd81885"
+  },
+  {
+    "id": "mcq_bhugol_04",
+    "chapterId": "bhugol",
+    "topicHi": "अपवाह तंत्र व नदियाँ",
+    "topicEn": "Drainage & Rivers",
+    "questionHi": "बनास, बेड़च और मेनाल नदियों का त्रिवेणी संगम कहाँ स्थित है?",
+    "questionEn": "Where is the Triveni Sangam of Banas, Berach, and Menal rivers located?",
+    "optionsHi": [
+      "रामेश्वर घाट (सवाई माधोपुर)",
+      "बीगोद (भीलवाड़ा)",
+      "राजमहल (टोंक)",
+      "बेणेश्वर (डूंगरपुर)"
+    ],
+    "optionsEn": [
+      "Rameshwar Ghat (Sawai Madhopur)",
+      "Bigod (Bhilwara)",
+      "Rajmahal (Tonk)",
+      "Beneshwar (Dungarpur)"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "बनास, बेड़च और मेनाल नदियाँ भीलवाड़ा जिले के बीगोद (मांडलगढ़ के पास) में मिलती हैं। राजमहल में बनास-डाई-खारी और बेणेश्वर में सोम-माही-जाखम का संगम है।",
+    "explanationEn": "Banas, Berach, and Menal meet at Bigod (Bhilwara). Rajmahal hosts Banas-Dai-Khari, and Beneshwar hosts Som-Mahi-Jakham.",
+    "importantFactHi": "बनास नदी पूर्णतः राजस्थान में बहने वाली सबसे लंबी नदी (लगभग 480–512 किमी) है।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RSSB CET",
+      "Patwar",
+      "REET",
+      "Rajasthan Police"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "राजस्थान हिंदी ग्रंथ अकादमी",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "f0f7a91040ccf12e35d3ab1c0e27f59e3f03eea3a7a45e39e962461c801758e0"
+  },
+  {
+    "id": "mcq_bhugol_05",
+    "chapterId": "bhugol",
+    "topicHi": "झीलें एवं बांध",
+    "topicEn": "Lakes & Dams",
+    "questionHi": "भारत के कुल नमक उत्पादन में राजस्थान की किस खारे पानी की झील का सर्वाधिक योगदान लगभग 8.7% रहता है?",
+    "questionEn": "Which saltwater lake in Rajasthan contributes approximately 8.7% of India’s total salt production?",
+    "optionsHi": [
+      "डीडवाना",
+      "पचपदरा",
+      "सांभर",
+      "लूणकरणसर"
+    ],
+    "optionsEn": [
+      "Didwana",
+      "Pachpadra",
+      "Sambhar",
+      "Lunkaransar"
+    ],
+    "correctIndex": 2,
+    "explanationHi": "सांभर झील (जयपुर-अजमेर-नागौर सीमा) भारत की सबसे बड़ी अंतःस्थलीय खारे पानी की झील है, जो देश के कुल नमक का लगभग 8.7% उत्पादित करती है। यहाँ 1990 से रामसर साइट घोषित है।",
+    "explanationEn": "Sambhar Lake is India’s largest inland saline lake, producing around 8.7% of India’s salt, and is a Ramsar wetland since 1990.",
+    "importantFactHi": "पचपदरा झील का नमक सर्वाधिक उत्तम (98% NaCl) माना जाता है और खारवाल जाति द्वारा मोरली झाड़ी से तैयार होता है।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RSSB CET",
+      "Patwar",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "डॉ. हरि मोहन सक्सेना",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "6ae5382de54caf34bc511a5509574a6f564c74313a8dc056d5a59af997442feb"
+  },
+  {
+    "id": "mcq_bhugol_06",
+    "chapterId": "bhugol",
+    "topicHi": "जलवायु एवं मानसून",
+    "topicEn": "Climate & Monsoon",
+    "questionHi": "कोपेन के जलवायु वर्गीकरण के अनुसार, बांसवाड़ा, डूंगरपुर और झालावाड़ जिले किस जलवायु प्रदेश में आते हैं?",
+    "questionEn": "According to Köppen’s climate classification, which climate zone includes Banswara, Dungarpur, and Jhalawar?",
+    "optionsHi": [
+      "BWhw",
+      "BShw",
+      "Cwg",
+      "Aw"
+    ],
+    "optionsEn": [
+      "BWhw",
+      "BShw",
+      "Cwg",
+      "Aw"
+    ],
+    "correctIndex": 3,
+    "explanationHi": "कोपेन के अनुसार दक्षिण एवं दक्षिण-पूर्वी राजस्थान (डूंगरपुर, बांसवाड़ा, प्रतापगढ़, झालावाड़) उष्णकटिबंधीय आर्द्र जलवायु प्रदेश \"Aw\" में आते हैं।",
+    "explanationEn": "Under Köppen’s classification, southern and south-eastern Rajasthan falls under the tropical wet/savanna \"Aw\" climate region.",
+    "importantFactHi": "राजस्थान में सर्वाधिक वर्षा वाला स्थान माउंट आबू तथा सर्वाधिक वर्षा वाला जिला झालावाड़ है।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "Patwar",
+      "RPSC 1st Grade"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "राजस्थान हिंदी ग्रंथ अकादमी",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "1ec3b9005a19d06a10afa7f6b0761fef425e20ef87ed429b0bf3376401f01e26"
+  },
+  {
+    "id": "mcq_bhugol_07",
+    "chapterId": "bhugol",
+    "topicHi": "मिट्टियाँ एवं कृषि",
+    "topicEn": "Soils & Agriculture",
+    "questionHi": "हाड़ौती पठार (कोटा, बूंदी, बारां, झालावाड़) में कपास एवं सोयाबीन के लिए उपयुक्त कौन-सी मिट्टी पाई जाती है?",
+    "questionEn": "Which soil type suitable for cotton and soybean is found in the Hadoti plateau?",
+    "optionsHi": [
+      "एरिडोसॉल्स",
+      "वर्टिसॉल्स (काली मिट्टी)",
+      "इनसेप्टीसॉल्स",
+      "अल्फीसॉल्स"
+    ],
+    "optionsEn": [
+      "Aridisols",
+      "Vertisols (Black Soil)",
+      "Inceptisols",
+      "Alfisols"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "हाड़ौती क्षेत्र में बेसाल्ट लावा से निर्मित मध्यम काली मिट्टी पाई जाती है, जिसे अमेरिकी वैज्ञानिक वर्गीकरण में \"वर्टिसॉल्स\" (Vertisols) कहा जाता है।",
+    "explanationEn": "Medium black soil formed from basaltic lava in the Hadoti region corresponds to Vertisols in USDA soil taxonomy.",
+    "importantFactHi": "पश्चिमी मरुस्थल में एरिडोसॉल्स एवं एंटीसॉल्स मृदा प्रमुखता से पाई जाती है।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "RBSE कक्षा 11 भूगोल",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "af4751b41f86f3d76a0890cd1966cc24c343c2c0e93f76f841dc305e1b402369"
+  },
+  {
+    "id": "mcq_bhugol_08",
+    "chapterId": "bhugol",
+    "topicHi": "वन एवं वन्यजीव",
+    "topicEn": "Forests & Wildlife",
+    "questionHi": "राजस्थान का कौन-सा राष्ट्रीय उद्यान साइबेरियन सारस (Siberian Crane) और विश्व धरोहर (UNESCO) दर्जे के लिए प्रसिद्ध है?",
+    "questionEn": "Which National Park of Rajasthan is famous for the Siberian Crane and UNESCO World Heritage status?",
+    "optionsHi": [
+      "रणथंभौर राष्ट्रीय उद्यान",
+      "केवलादेव घना राष्ट्रीय उद्यान",
+      "मुकुंदरा हिल्स राष्ट्रीय उद्यान",
+      "सरिस्का अभयारण्य"
+    ],
+    "optionsEn": [
+      "Ranthambore National Park",
+      "Keoladeo Ghana National Park",
+      "Mukundra Hills National Park",
+      "Sariska Sanctuary"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "भरतपुर स्थित केवलादेव घना राष्ट्रीय उद्यान को 1981 में राष्ट्रीय उद्यान और 1985 में UNESCO विश्व प्राकृतिक धरोहर घोषित किया गया। इसे पक्षियों का स्वर्ग कहा जाता है।",
+    "explanationEn": "Keoladeo Ghana National Park (Bharatpur) was designated a National Park in 1981 and a UNESCO World Heritage Site in 1985.",
+    "importantFactHi": "राजस्थान में केवलादेव और सांभर झील दो प्रमुख रामसर आर्द्रभूमि स्थल हैं।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "REET",
+      "Rajasthan Police",
+      "RSSB CET"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान वन विभाग एवं RBSE",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "35dea0b78ceae180893affdfa3965ec00a4a5f96db0cc66f79d8bfd97bfa0a3a"
+  },
+  {
+    "id": "mcq_bhugol_09",
+    "chapterId": "bhugol",
+    "topicHi": "खनिज संसाधन",
+    "topicEn": "Mineral Resources",
+    "questionHi": "राजस्थान में शीशा-जस्ता की प्रसिद्ध \"जावर खान\" किस जिले में स्थित है?",
+    "questionEn": "In which district is the famous lead-zinc \"Zawar Mine\" of Rajasthan located?",
+    "optionsHi": [
+      "भीलवाड़ा",
+      "राजसमंद",
+      "उदयपुर",
+      "सिरोही"
+    ],
+    "optionsEn": [
+      "Bhilwara",
+      "Rajsamand",
+      "Udaipur",
+      "Sirohi"
+    ],
+    "correctIndex": 2,
+    "explanationHi": "उदयपुर जिले के जावर क्षेत्र में राणा लाखा के शासनकाल से ही शीशा-जस्ता और चांदी का उत्खनन हो रहा है। रामपुरा-आगूचा (भीलवाड़ा) और राजपुरा-दरीबा (राजसमंद) अन्य प्रमुख क्षेत्र हैं।",
+    "explanationEn": "Zawar mines in Udaipur have been famous for lead-zinc and silver extraction since the reign of Rana Lakha.",
+    "importantFactHi": "राजस्थान का वोलेस्टोनाइट, जैस्पर और सीसा-जस्ता उत्पादन में देश में एकाधिकार है।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "Patwar",
+      "RSSB CET",
+      "Rajasthan Police"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान खान एवं भूविज्ञान विभाग",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "e336a25a999cf1256c82d350e54e9c9f265ea95970d883512c3a37810796c525"
+  },
+  {
+    "id": "mcq_bhugol_10",
+    "chapterId": "bhugol",
+    "topicHi": "सिंचाई परियोजनाएँ",
+    "topicEn": "Irrigation Projects",
+    "questionHi": "इंदिरा गांधी नहर परियोजना (IGNP) को जल किस बैराज से प्राप्त होता है?",
+    "questionEn": "From which barrage does the Indira Gandhi Canal Project (IGNP) draw its water?",
+    "optionsHi": [
+      "भाखड़ा बांध",
+      "पोंग बांध",
+      "हरिके बैराज",
+      "कोटा बैराज"
+    ],
+    "optionsEn": [
+      "Bhakra Dam",
+      "Pong Dam",
+      "Harike Barrage",
+      "Kota Barrage"
+    ],
+    "correctIndex": 2,
+    "explanationHi": "इंदिरा गांधी नहर परियोजना (मूल नाम राजस्थान नहर, संकल्पना कंवर सेन) सतलुज और व्यास नदियों के संगम पर निर्मित हरिके बैराज (पंजाब) से निकलती है।",
+    "explanationEn": "IGNP originates from Harike Barrage in Punjab at the confluence of the Sutlej and Beas rivers.",
+    "importantFactHi": "कंवर सेन को राजस्थान की \"मरुगंगा\" (IGNP) का जनक माना जाता है; 2 नवंबर 1984 को इसका नाम इंदिरा गांधी नहर पड़ा।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "डॉ. हरि मोहन सक्सेना",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "8fe914440af181d601d0741ed7c2e2ad1986d453ebfa7dd7843a27b6fab87434"
+  },
+  {
+    "id": "mcq_kala_01",
+    "chapterId": "kala_sanskriti",
+    "topicHi": "राजस्थान के दुर्ग",
+    "topicEn": "Forts of Rajasthan",
+    "questionHi": "2013 में UNESCO की विश्व धरोहर सूची में शामिल राजस्थान के 6 पहाड़ी दुर्गों में कौन-सा दुर्ग शामिल नहीं है?",
+    "questionEn": "Which of the following forts is NOT among the 6 Hill Forts of Rajasthan inscribed by UNESCO in 2013?",
+    "optionsHi": [
+      "चित्तौड़गढ़",
+      "गागरोन",
+      "मेहरानगढ़",
+      "जैसलमेर"
+    ],
+    "optionsEn": [
+      "Chittorgarh",
+      "Gagron",
+      "Mehrangarh",
+      "Jaisalmer"
+    ],
+    "correctIndex": 2,
+    "explanationHi": "21 जून 2013 को UNESCO ने \"चीकू गाजर आम\" (चित्तौड़गढ़, कुंभलगढ़, गागरोन, जैसलमेर, रणथंभौर, आमेर) 6 दुर्गों को विश्व धरोहर घोषित किया। मेहरानगढ़ (जोधपुर) इसमें शामिल नहीं है।",
+    "explanationEn": "In June 2013, UNESCO inscribed Chittorgarh, Kumbhalgarh, Gagron, Jaisalmer, Ranthambore, and Amer forts. Mehrangarh is not part of this group.",
+    "importantFactHi": "गागरोन (झालावाड़) एक प्रसिद्ध \"जलदुर्ग\" (औदुक दुर्ग) है, जो आहू व कालीसिंध नदियों के संगम पर स्थित है।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "RBSE कक्षा 10 कला एवं संस्कृति",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "5c78be6df2df2339619fb758f18041d3112fe37f8b8324855cd95c006c29f874"
+  },
+  {
+    "id": "mcq_kala_02",
+    "chapterId": "kala_sanskriti",
+    "topicHi": "चित्रकला शैलियाँ",
+    "topicEn": "Schools of Painting",
+    "questionHi": "प्रसिद्ध चित्र \"बणी-ठणी\" (किशनगढ़ शैली) के चित्रकार कौन थे?",
+    "questionEn": "Who painted the famous \"Bani-Thani\" painting of the Kishangarh school?",
+    "optionsHi": [
+      "साहिबराम",
+      "निहालचंद",
+      "डालू",
+      "रुकनुद्दीन"
+    ],
+    "optionsEn": [
+      "Sahibram",
+      "Nihalchand",
+      "Dalu",
+      "Ruknuddin"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "मोरध्वज निहालचंद ने किशनगढ़ के शासक सावंत सिंह (नागरीदास) के शासनकाल में \"बणी-ठणी\" का चित्रण किया। एरिक डिक्सन ने इसे \"भारत की मोनालिसा\" कहा।",
+    "explanationEn": "Mordhwaj Nihalchand painted Bani-Thani under Raja Sawant Singh (Nagari Das) of Kishangarh; Eric Dickson called it \"India’s Mona Lisa\".",
+    "importantFactHi": "5 मई 1973 को भारत सरकार ने बणी-ठणी पर 20 पैसे का डाक टिकट जारी किया था।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RSSB CET",
+      "Patwar",
+      "REET",
+      "Rajasthan Police"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "जयसिंह नीरज — राजस्थानी चित्रकला",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "25126233ab46eb30db9ebb2dc3fd0473707044eaff28a915b13e0d901c43cedc"
+  },
+  {
+    "id": "mcq_kala_03",
+    "chapterId": "kala_sanskriti",
+    "topicHi": "लोक देवता एवं देवियाँ",
+    "topicEn": "Folk Deities",
+    "questionHi": "किस लोक देवता को \"गोरक्षक\", \"जाहरपीर\" तथा \"नागों का देवता\" के रूप में पूजा जाता है?",
+    "questionEn": "Which folk deity is worshipped as \"Gau-Rakshak\", \"Jaharpeer\", and the deity of snakes?",
+    "optionsHi": [
+      "पाबूजी",
+      "तेजाजी",
+      "गोगाजी",
+      "रामदेवजी"
+    ],
+    "optionsEn": [
+      "Pabuji",
+      "Tejaji",
+      "Gogaji",
+      "Ramdevji"
+    ],
+    "correctIndex": 2,
+    "explanationHi": "गोगाजी (जन्म ददरेवा, चूरू; मुख्य मंदिर गोगामेड़ी, हनुमानगढ़) को महमूद गजनवी से युद्ध करने के कारण \"जाहरपीर\" (साक्षात पीर) कहा गया। खेजड़ी वृक्ष के नीचे इनके थान होते हैं।",
+    "explanationEn": "Gogaji (Dadrewa, Churu; Gogamedi, Hanumangarh) was called \"Jaharpeer\" and is widely revered as the protector of cattle and snakes.",
+    "importantFactHi": "पाबूजी को ऊँटों के देवता तथा रामदेवजी को \"रुणिचा रा धणी\" और \"पीरों का पीर\" कहा जाता है।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "REET",
+      "Grade 3 Teacher",
+      "RSSB CET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "RBSE कक्षा 10 संस्कृति",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "03c8617c33e7a962a37f2dd6c29a7e970eab9f942ac5155594e2c1d3d5f457d8"
+  },
+  {
+    "id": "mcq_kala_04",
+    "chapterId": "kala_sanskriti",
+    "topicHi": "लोक नृत्य एवं संगीत",
+    "topicEn": "Folk Dances & Music",
+    "questionHi": "कालबेलिया नृत्य को किस वर्ष UNESCO की अमूर्त सांस्कृतिक विरासत सूची में शामिल किया गया था?",
+    "questionEn": "In which year was the Kalbelia folk dance inscribed on UNESCO’s Intangible Cultural Heritage list?",
+    "optionsHi": [
+      "2008",
+      "2010",
+      "2013",
+      "2016"
+    ],
+    "optionsEn": [
+      "2008",
+      "2010",
+      "2013",
+      "2016"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "राजस्थान के प्रसिद्ध सपेरा/कालबेलिया लोकगीत व नृत्य को वर्ष 2010 में UNESCO की अमूर्त सांस्कृतिक विरासत सूची में स्थान मिला। गुलाबो सपेरा इसकी अंतरराष्ट्रीय ख्यातिप्राप्त नृत्यांगना हैं।",
+    "explanationEn": "Kalbelia folk songs and dances of Rajasthan were inscribed on UNESCO’s Representative List of the Intangible Cultural Heritage in 2010.",
+    "importantFactHi": "शंकरीया, पणिहारी, इंडोणी और बागड़िया कालबेलिया समाज के प्रमुख नृत्य हैं।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान हिंदी ग्रंथ अकादमी",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "dc84635a7fbfa2cc76a288ccefa74a6630ae88ab6c5064ff846669958c9d63f9"
+  },
+  {
+    "id": "mcq_kala_05",
+    "chapterId": "kala_sanskriti",
+    "topicHi": "मेले एवं त्योहार",
+    "topicEn": "Fairs & Festivals",
+    "questionHi": "राजस्थान के प्रसिद्ध \"बेणेश्वर मेले\" (आदिवासियों का कुंभ) का आयोजन किस तिथि को होता है?",
+    "questionEn": "On which lunar date is the famous \"Beneshwar Fair\" (Kumbh of Tribals) held in Rajasthan?",
+    "optionsHi": [
+      "कार्तिक पूर्णिमा",
+      "माघ पूर्णिमा",
+      "चैत्र अमावस्या",
+      "भाद्रपद शुक्ल दशमी"
+    ],
+    "optionsEn": [
+      "Kartik Purnima",
+      "Magh Purnima",
+      "Chaitra Amavasya",
+      "Bhadrapada Shukla Dashami"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "डूंगरपुर जिले के नवाटापरा (सोम-माही-जाखम संगम) में माघ पूर्णिमा को बेणेश्वर मेला लगता है, जहाँ संत मावजी के अनुयायी एकत्र होते हैं।",
+    "explanationEn": "Beneshwar Fair is held on Magh Purnima at the confluence of Som, Mahi, and Jakham rivers in Dungarpur.",
+    "importantFactHi": "कार्तिक पूर्णिमा को पुष्कर (अजमेर), कोलायत (बीकानेर) व चंद्रभागा (झालावाड़) मेले भरते हैं।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "REET",
+      "Patwar",
+      "RSSB CET"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "RBSE राजस्थान अध्ययन",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "a8321ded533a65f6c02ac48a17d0e0bd31d9e3b5f5e9fbd272769021170e3819"
+  },
+  {
+    "id": "mcq_kala_06",
+    "chapterId": "kala_sanskriti",
+    "topicHi": "हस्तकला व स्थापत्य",
+    "topicEn": "Handicrafts & Architecture",
+    "questionHi": "थेवा कला (सोने की कांच पर सूक्ष्म कारीगरी) राजस्थान के किस जिले की विश्वप्रसिद्ध हस्तकला है?",
+    "questionEn": "Thewa art (intricate gold-work on glass) is world-famous from which district of Rajasthan?",
+    "optionsHi": [
+      "बीकानेर",
+      "जयपुर",
+      "प्रतापगढ़",
+      "नाथद्वारा"
+    ],
+    "optionsEn": [
+      "Bikaner",
+      "Jaipur",
+      "Pratapgarh",
+      "Nathdwara"
+    ],
+    "correctIndex": 2,
+    "explanationHi": "थेवा कला प्रतापगढ़ के राजसोनी परिवार की परंपरागत कला है, जिसके लिए महेश राजसोनी को पद्मश्री से सम्मानित किया गया।",
+    "explanationEn": "Thewa art is traditionally practiced by the Rajsoni family of Pratapgarh, earning Mahesh Rajsoni the Padma Shri.",
+    "importantFactHi": "उस्ता कला बीकानेर, मीनाकारी/ब्लू पॉटरी जयपुर और पिछवाई कला नाथद्वारा की प्रसिद्ध है।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RSSB CET",
+      "Rajasthan Police",
+      "Grade 3 Teacher"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "राजस्थान हिंदी ग्रंथ अकादमी",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "94be340120d29fda82c821d348ef5b01a89d150151d43eeb0e9da38223cccbe5"
+  },
+  {
+    "id": "mcq_kala_07",
+    "chapterId": "kala_sanskriti",
+    "topicHi": "राजस्थानी साहित्य",
+    "topicEn": "Rajasthani Literature",
+    "questionHi": "\"वेलि क्रिसन रुक्मणी री\" की रचना अकबर के दरबारी किस राठौड़ राजकुमार ने की थी?",
+    "questionEn": "Which Rathore prince in Akbar’s court authored \"Veli Krisan Rukmani Ri\"?",
+    "optionsHi": [
+      "दुरसा आढ़ा",
+      "पृथ्वीराज राठौड़",
+      "मूहणोत नैणसी",
+      "सूर्यमल्ल मीसण"
+    ],
+    "optionsEn": [
+      "Dursa Adha",
+      "Prithviraj Rathore",
+      "Muhnot Nainsi",
+      "Suryamall Misran"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "बीकानेर के पृथ्वीराज राठौड़ (\"पीथल\") ने गागरोन दुर्ग में रहकर डिंगल भाषा में \"वेलि क्रिसन रुक्मणी री\" की रचना की, जिसे दुरसा आढ़ा ने \"पाँचवाँ वेद एवं 19वाँ पुराण\" कहा।",
+    "explanationEn": "Prithviraj Rathore of Bikaner wrote \"Veli Krisan Rukmani Ri\" in Dingal at Gagron Fort; Dursa Adha praised it as the 5th Veda.",
+    "importantFactHi": "एल.पी. टेस्सीटोरी ने पृथ्वीराज राठौड़ को \"डिंगल का हेरोस\" कहा है।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RPSC 1st Grade",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "मोतीलाल मेनारिया — राजस्थानी साहित्य",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "26a466ad7e2487153cf1430898b74b6f7fb00225177818b9fd9b389f183e2764"
+  },
+  {
+    "id": "mcq_kala_08",
+    "chapterId": "kala_sanskriti",
+    "topicHi": "संत एवं संप्रदाय",
+    "topicEn": "Saints & Sects",
+    "questionHi": "बिश्नोई संप्रदाय के प्रवर्तक संत जाम्भोजी ने अपने अनुयायियों को कुल कितने नियमों के पालन का उपदेश दिया?",
+    "questionEn": "How many rules did Sant Jambhoji, founder of the Bishnoi sect, prescribe for his followers?",
+    "optionsHi": [
+      "24 नियम",
+      "29 नियम",
+      "36 नियम",
+      "42 नियम"
+    ],
+    "optionsEn": [
+      "24 rules",
+      "29 rules",
+      "36 rules",
+      "42 rules"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "संत जाम्भोजी (जन्म पीपासर, नागौर) ने 1485 ई. में समराथल धोरा (बीकानेर) में 29 (बीस + नौ) नियमों के साथ बिश्नोई संप्रदाय की स्थापना की।",
+    "explanationEn": "Sant Jambhoji founded the Bishnoi sect in 1485 CE at Samrathal Dhora (Bikaner) with 29 (Bees + Nau) rules emphasizing ecology and compassion.",
+    "importantFactHi": "जसनाथी संप्रदाय में 36 नियम और चरणदासी संप्रदाय में 42 नियम होते हैं।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "REET",
+      "RSSB CET",
+      "Rajasthan Police"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "RBSE कक्षा 10 संस्कृति",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "2459eac388484346863dd16942bc69ad2043d52fe99eb9dfdecb85cbf4ac8371"
+  },
+  {
+    "id": "mcq_kala_09",
+    "chapterId": "kala_sanskriti",
+    "topicHi": "मंदिर स्थापत्य",
+    "topicEn": "Temple Architecture",
+    "questionHi": "ओसियां (जोधपुर) और आभानेरी (दौसा) के प्राचीन मंदिर मुख्यतः किस स्थापत्य शैली में निर्मित हैं?",
+    "questionEn": "In which architectural style are the ancient temples of Osian (Jodhpur) and Abhaneri (Dausa) built?",
+    "optionsHi": [
+      "भूमिजा शैली",
+      "महामारु (गुर्जर-प्रतिहार) शैली",
+      "द्रविड़ शैली",
+      "एकायतन शैली"
+    ],
+    "optionsEn": [
+      "Bhumija style",
+      "Mahamaru (Gurjara-Pratihara) style",
+      "Dravida style",
+      "Ekayatana style"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "8वीं से 11वीं सदी के मध्य राजस्थान में विकसित गुर्जर-प्रतिहार या महामारु शैली के प्रमुख उदाहरण ओसियां के हरिहर/सच्चिया माता मंदिर, आभानेरी का हर्षत माता मंदिर और किराड़ू (बाड़मेर) के मंदिर हैं।",
+    "explanationEn": "Temples at Osian, Abhaneri, and Kiradu exemplify the Mahamaru (Gurjara-Pratihara) architectural style of early medieval Rajasthan.",
+    "importantFactHi": "राजस्थान में भूमिजा शैली का सबसे प्राचीन मंदिर पाली जिले का सेवाड़ी जैन मंदिर है।",
+    "difficulty": "hard",
+    "examRelevance": [
+      "RPSC RAS",
+      "RPSC 1st Grade"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान हिंदी ग्रंथ अकादमी",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "0d4be20a48b3d573fdda4c7a5f3de68a34fcb8adbd5f3187e91a3d3145571d15"
+  },
+  {
+    "id": "mcq_kala_10",
+    "chapterId": "kala_sanskriti",
+    "topicHi": "वाद्य यंत्र एवं लोकनाट्य",
+    "topicEn": "Musical Instruments & Folk Theatre",
+    "questionHi": "निम्नलिखित में से कौन-सा एक \"तत् वाद्य यंत्र\" (तार से बजने वाला) नहीं है?",
+    "questionEn": "Which of the following is NOT a stringed (\"Tat\") musical instrument?",
+    "optionsHi": [
+      "रावणहत्था",
+      "भपंग",
+      "अलगोजा",
+      "कमायचा"
+    ],
+    "optionsEn": [
+      "Ravanhattha",
+      "Bhapang",
+      "Algoza",
+      "Kamaycha"
+    ],
+    "correctIndex": 2,
+    "explanationHi": "अलगोजा राजस्थान का राज्य वाद्य यंत्र है, जो फूंक से बजने वाला \"सुषिर वाद्य यंत्र\" है। रावणहत्था, भपंग और कमायचा तत् (तार वाले) वाद्य यंत्र हैं।",
+    "explanationEn": "Algoza (state instrument of Rajasthan) is a wind (\"Sushir\") instrument, whereas Ravanhattha, Bhapang, and Kamaycha are stringed (\"Tat\") instruments.",
+    "importantFactHi": "जहूर खां मेवाती भपंग के प्रसिद्ध कलाकार (भपंग का जादूगर) रहे हैं।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RSSB CET",
+      "Patwar",
+      "Grade 3 Teacher"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान कला संस्कृति — कोमल कोठारी संदर्भ",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "ee8038e8460927ca83e988c3da4d2934d73bab2bb2ae191ead01b30fbc4a6e0f"
+  },
+  {
+    "id": "mcq_raj_01",
+    "chapterId": "rajvyavastha",
+    "topicHi": "राज्यपाल एवं कार्यपालिका",
+    "topicEn": "Governor & Executive",
+    "questionHi": "राजस्थान के प्रथम राज्यपाल कौन थे, जिन्होंने 1 नवंबर 1956 को पदभार ग्रहण किया?",
+    "questionEn": "Who was the first Governor of Rajasthan, assuming office on 1 November 1956?",
+    "optionsHi": [
+      "डॉ. संपूर्णानंद",
+      "सरदार गुरुमुख निहाल सिंह",
+      "सरदार हुकम सिंह",
+      "वेदपाल त्यागी"
+    ],
+    "optionsEn": [
+      "Dr. Sampurnanand",
+      "Sardar Gurmukh Nihal Singh",
+      "Sardar Hukam Singh",
+      "Vedpal Tyagi"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "7वें संविधान संशोधन 1956 द्वारा राजप्रमुख का पद समाप्त कर राज्यपाल का पद सृजित हुआ और सरदार गुरुमुख निहाल सिंह राजस्थान के प्रथम (तथा सर्वाधिक लंबी अवधि वाले) राज्यपाल बने।",
+    "explanationEn": "Following the 7th Constitutional Amendment (1956), Sardar Gurmukh Nihal Singh became the first (and longest-serving) Governor of Rajasthan.",
+    "importantFactHi": "प्रतिभा पाटिल राजस्थान की प्रथम महिला राज्यपाल (2004–2007) थीं।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar",
+      "Rajasthan Police"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "जनक सिंह मीणा — राजस्थान की राजव्यवस्था",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "7894b48e54f87cca3756c253c7dd5e20b1952839f598723bf8226e16878b4a43"
+  },
+  {
+    "id": "mcq_raj_02",
+    "chapterId": "rajvyavastha",
+    "topicHi": "मुख्यमंत्री एवं मंत्रिपरिषद",
+    "topicEn": "Chief Minister & Council",
+    "questionHi": "राजस्थान के प्रथम निर्वाचित मुख्यमंत्री कौन थे?",
+    "questionEn": "Who was the first elected Chief Minister of Rajasthan?",
+    "optionsHi": [
+      "हीरालाल शास्त्री",
+      "जयनारायण व्यास",
+      "टीकाराम पालीवाल",
+      "मोहनलाल सुखाड़िया"
+    ],
+    "optionsEn": [
+      "Hiralal Shastri",
+      "Jai Narayan Vyas",
+      "Tika Ram Paliwal",
+      "Mohanlal Sukhadia"
+    ],
+    "correctIndex": 2,
+    "explanationHi": "1952 के प्रथम आम चुनाव के बाद 3 मार्च 1952 को टीकाराम पालीवाल राजस्थान के प्रथम निर्वाचित मुख्यमंत्री बने। हीरालाल शास्त्री प्रथम मनोनीत मुख्यमंत्री थे।",
+    "explanationEn": "After the 1952 elections, Tika Ram Paliwal became the first elected Chief Minister of Rajasthan on 3 March 1952 (Hiralal Shastri was the first nominated CM).",
+    "importantFactHi": "जयनारायण व्यास एकमात्र ऐसे मुख्यमंत्री रहे जो मनोनीत और निर्वाचित दोनों रूपों में मुख्यमंत्री बने।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RSSB CET",
+      "Patwar",
+      "REET",
+      "Rajasthan Police"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "राजस्थान हिंदी ग्रंथ अकादमी — राजव्यवस्था",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "7c079e74408073f9765bffb76212e44bef42ad3ee5ad81677d30429fd15611fd"
+  },
+  {
+    "id": "mcq_raj_03",
+    "chapterId": "rajvyavastha",
+    "topicHi": "पंचायती राज व्यवस्था",
+    "topicEn": "Panchayati Raj System",
+    "questionHi": "भारत में सर्वप्रथम त्रिस्तरीय पंचायती राज व्यवस्था का शुभारंभ 2 अक्टूबर 1959 को राजस्थान के किस गाँव से हुआ?",
+    "questionEn": "From which village in Rajasthan was India’s first three-tier Panchayati Raj system inaugurated on 2 October 1959?",
+    "optionsHi": [
+      "बगदरी (नागौर)",
+      "बस्सी (जयपुर)",
+      "सूरतगढ़ (श्रीगंगानगर)",
+      "सांगानेर (जयपुर)"
+    ],
+    "optionsEn": [
+      "Bagdari (Nagaur)",
+      "Bassi (Jaipur)",
+      "Suratgarh (Sri Ganganagar)",
+      "Sanganer (Jaipur)"
+    ],
+    "correctIndex": 0,
+    "explanationHi": "पं. जवाहरलाल नेहरू ने बलवंतराय मेहता समिति की सिफारिशों के आधार पर 2 अक्टूबर 1959 को नागौर जिले के बगदरी गाँव से त्रिस्तरीय पंचायती राज का उद्घाटन किया।",
+    "explanationEn": "Prime Minister Jawaharlal Nehru inaugurated India’s three-tier Panchayati Raj system at Bagdari village in Nagaur on 2 October 1959.",
+    "importantFactHi": "73वाँ संविधान संशोधन अधिनियम 1992 (लागू 24 अप्रैल 1993) द्वारा पंचायती राज को संवैधानिक दर्जा मिला।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "M. Laxmikanth एवं राजस्थान पंचायती राज अधिनियम 1994",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "3804b26b11a5a1124b33360a69d398b7fe8f3d1b66e4f4067592507883fab6ee"
+  },
+  {
+    "id": "mcq_raj_04",
+    "chapterId": "rajvyavastha",
+    "topicHi": "संवैधानिक आयोग (RPSC)",
+    "topicEn": "Constitutional Bodies (RPSC)",
+    "questionHi": "राजस्थान लोक सेवा आयोग (RPSC) की स्थापना किस वर्ष हुई तथा वर्तमान में इसका मुख्यालय कहाँ स्थित है?",
+    "questionEn": "In which year was the Rajasthan Public Service Commission (RPSC) established and where is its headquarters located?",
+    "optionsHi": [
+      "1949, जयपुर",
+      "1949, अजमेर (मुख्यालय 1956 में स्थानांतरित)",
+      "1950, जोधपुर",
+      "1956, बीकानेर"
+    ],
+    "optionsEn": [
+      "1949, Jaipur",
+      "1949, Ajmer (shifted in 1956)",
+      "1950, Jodhpur",
+      "1956, Bikaner"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "RPSC की स्थापना 20 अगस्त 1949 के अध्यादेश (प्रभावी 22 दिसंबर 1949) से जयपुर में हुई थी। पी. सत्यनारायण राव समिति की सिफारिश पर 1956 में इसका मुख्यालय अजमेर (घूघरा घाटी) स्थानांतरित किया गया।",
+    "explanationEn": "RPSC was established in 1949 in Jaipur and shifted to Ajmer in 1956 on the recommendation of the P. Satyanarayan Rao Committee.",
+    "importantFactHi": "RPSC के प्रथम अध्यक्ष सर एस.के. घोष थे।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RPSC 1st Grade",
+      "RSSB CET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "राजस्थान लोक सेवा आयोग आधिकारिक अभिलेख",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "614ce6be85de899325c57bcb5710be69bb164d30f9547506dea4fe24d8441a3a"
+  },
+  {
+    "id": "mcq_raj_05",
+    "chapterId": "rajvyavastha",
+    "topicHi": "राज्य विधानसभा",
+    "topicEn": "State Legislative Assembly",
+    "questionHi": "राजस्थान विधानसभा की सदस्य संख्या किस विधानसभा चुनाव से बढ़ाकर 200 कर दी गई?",
+    "questionEn": "From which Rajasthan Legislative Assembly election was the seat strength increased to 200?",
+    "optionsHi": [
+      "चौथी विधानसभा (1967)",
+      "पाँचवीं विधानसभा (1972)",
+      "छठी विधानसभा (1977)",
+      "सातवीं विधानसभा (1980)"
+    ],
+    "optionsEn": [
+      "4th Assembly (1967)",
+      "5th Assembly (1972)",
+      "6th Assembly (1977)",
+      "7th Assembly (1980)"
+    ],
+    "correctIndex": 2,
+    "explanationHi": "प्रथम विधानसभा (1952) में 160 सीटें थीं, जो बाद में 176, 184 और 1977 की छठी विधानसभा में परिसीमन के बाद बढ़ाकर 200 कर दी गईं।",
+    "explanationEn": "Rajasthan Assembly strength grew from 160 (1952) to 176, 184, and finally 200 in the 6th Assembly (1977).",
+    "importantFactHi": "वर्तमान में 200 सीटों में से 34 सीटें SC तथा 25 सीटें ST वर्ग के लिए आरक्षित हैं।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान विधानसभा आधिकारिक पोर्टल",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "7702ff1a034df25f73ada6aca3a013b418629cf4118b09664344674bd09c1d0a"
+  },
+  {
+    "id": "mcq_raj_06",
+    "chapterId": "rajvyavastha",
+    "topicHi": "उच्च न्यायालय एवं न्यायपालिका",
+    "topicEn": "High Court & Judiciary",
+    "questionHi": "राजस्थान उच्च न्यायालय की स्थापना 29 अगस्त 1949 को कहाँ की गई तथा इसके प्रथम मुख्य न्यायाधीश कौन थे?",
+    "questionEn": "Where was the Rajasthan High Court inaugurated on 29 August 1949 and who was its first Chief Justice?",
+    "optionsHi": [
+      "जोधपुर, कमलकांत वर्मा",
+      "जयपुर, कैलाशनाथ वांचू",
+      "जोधपुर, जे.एस. वर्मा",
+      "अजमेर, सरजू प्रसाद"
+    ],
+    "optionsEn": [
+      "Jodhpur, Kamalkant Verma",
+      "Jaipur, Kailash Nath Wanchoo",
+      "Jodhpur, J.S. Verma",
+      "Ajmer, Sarjoo Prasad"
+    ],
+    "correctIndex": 0,
+    "explanationHi": "29 अगस्त 1949 को जोधपुर में राजप्रमुख सवाई मानसिंह द्वितीय ने राजस्थान उच्च न्यायालय का उद्घाटन किया; न्यायमूर्ति कमलकांत वर्मा प्रथम मुख्य न्यायाधीश बने। 1977 में जयपुर पीठ की पुनः स्थापना हुई।",
+    "explanationEn": "Inaugurated at Jodhpur on 29 August 1949 with Justice Kamalkant Verma as the first Chief Justice; the Jaipur Bench was re-established in 1977.",
+    "importantFactHi": "राजस्थान उच्च न्यायालय की मुख्य पीठ जोधपुर और खंडपीठ जयपुर में है।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Rajasthan Police"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान की राजव्यवस्था",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "6e46be2af18d689e299687f428b8cf116a2a8a69f45a03022142f72259cae320"
+  },
+  {
+    "id": "mcq_raj_07",
+    "chapterId": "rajvyavastha",
+    "topicHi": "सांविधिक आयोग",
+    "topicEn": "Statutory Commissions",
+    "questionHi": "राजस्थान राज्य मानवाधिकार आयोग के प्रथम अध्यक्ष कौन थे?",
+    "questionEn": "Who was the first Chairperson of the Rajasthan State Human Rights Commission?",
+    "optionsHi": [
+      "न्यायमूर्ति एन.के. जैन",
+      "न्यायमूर्ति कांता भटनागर",
+      "न्यायमूर्ति प्रकाश टाटिया",
+      "न्यायमूर्ति गोपालकृष्ण व्यास"
+    ],
+    "optionsEn": [
+      "Justice N.K. Jain",
+      "Justice Kanta Bhatnagar",
+      "Justice Prakash Tatia",
+      "Justice Gopal Krishan Vyas"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "राजस्थान राज्य मानवाधिकार आयोग का गठन 18 जनवरी 1999 की अधिसूचना से हुआ (कार्य प्रारंभ मार्च 2000) और न्यायमूर्ति कांता भटनागर इसकी प्रथम अध्यक्ष थीं।",
+    "explanationEn": "Justice Kanta Bhatnagar served as the first Chairperson of the Rajasthan State Human Rights Commission (operational March 2000).",
+    "importantFactHi": "वर्तमान संशोधन (2019) के बाद आयोग में 1 अध्यक्ष और 2 सदस्य होते हैं (कार्यकाल 3 वर्ष या 70 वर्ष आयु)।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "RSHRC आधिकारिक अभिलेख",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "2ecefa429353dc0a42e0f880676c11596ccb9a1733d6080ebff03e4569290b8d"
+  },
+  {
+    "id": "mcq_raj_08",
+    "chapterId": "rajvyavastha",
+    "topicHi": "लोकायुक्त एवं सूचना आयोग",
+    "topicEn": "Lokayukta & Information Commission",
+    "questionHi": "राजस्थान के प्रथम लोकायुक्त (1973) कौन नियुक्त किए गए थे?",
+    "questionEn": "Who was appointed as the first Lokayukta of Rajasthan in 1973?",
+    "optionsHi": [
+      "के.पी.यू. मेनन",
+      "आई.डी. दुआ",
+      "डी.पी. गुप्ता",
+      "एस.एस. कोठारी"
+    ],
+    "optionsEn": [
+      "K.P.U. Menon",
+      "I.D. Dua",
+      "D.P. Gupta",
+      "S.S. Kothari"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "राजस्थान लोकायुक्त तथा उप-लोकायुक्त अधिनियम 1973 के तहत न्यायमूर्ति आई.डी. दुआ प्रथम लोकायुक्त तथा के.पी.यू. मेनन प्रथम उप-लोकायुक्त बने।",
+    "explanationEn": "Under the 1973 Act, Justice I.D. Dua became the first Lokayukta and K.P.U. Menon became the first Up-Lokayukta of Rajasthan.",
+    "importantFactHi": "राजस्थान में मुख्यमंत्री, उच्च न्यायालय के न्यायाधीश, महालेखाकार और सरपंच लोकायुक्त के क्षेत्राधिकार से बाहर हैं।",
+    "difficulty": "hard",
+    "examRelevance": [
+      "RPSC RAS",
+      "RPSC 1st Grade"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान की राजव्यवस्था — हिंदी ग्रंथ अकादमी",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "2dede0e46238800cd91004945c174e26ac04dbd89a2127d89ac33296acc6c982"
+  },
+  {
+    "id": "mcq_raj_09",
+    "chapterId": "rajvyavastha",
+    "topicHi": "राज्य निर्वाचन एवं वित्त आयोग",
+    "topicEn": "State Election & Finance Commission",
+    "questionHi": "राजस्थान राज्य निर्वाचन आयोग का गठन अनुच्छेद 243K के तहत किस वर्ष किया गया?",
+    "questionEn": "In which year was the Rajasthan State Election Commission constituted under Article 243K?",
+    "optionsHi": [
+      "1992",
+      "1994",
+      "1995",
+      "1999"
+    ],
+    "optionsEn": [
+      "1992",
+      "1994",
+      "1995",
+      "1999"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "73वें और 74वें संविधान संशोधन के बाद अनुच्छेद 243K व 243ZA के तहत जुलाई 1994 में राजस्थान राज्य निर्वाचन आयोग का गठन हुआ; इसके प्रथम मुख्य निर्वाचन आयुक्त अमरसिंह राठौड़ थे।",
+    "explanationEn": "Constituted in July 1994 under Articles 243K and 243ZA, with Amar Singh Rathore as the first State Election Commissioner.",
+    "importantFactHi": "राज्य निर्वाचन आयोग केवल पंचायती राज व नगरीय निकायों के चुनाव करवाता है, विधानसभा/लोकसभा के नहीं।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "Patwar",
+      "RSSB CET"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "SEC राजस्थान आधिकारिक विवरण",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "2632d81f9e88d9c59201399b7d5704a95ebc977cbf3ceef45216eaa69f262e86"
+  },
+  {
+    "id": "mcq_raj_10",
+    "chapterId": "rajvyavastha",
+    "topicHi": "प्रशासनिक सचिवालय",
+    "topicEn": "Secretariat & Administration",
+    "questionHi": "राजस्थान के प्रथम मुख्य सचिव (Chief Secretary) कौन थे?",
+    "questionEn": "Who was the first Chief Secretary of Rajasthan?",
+    "optionsHi": [
+      "के. राधाकृष्णन",
+      "भगवंत सिंह मेहता",
+      "वी. नारायणन",
+      "कुशल सिंह"
+    ],
+    "optionsEn": [
+      "K. Radhakrishnan",
+      "Bhagwant Singh Mehta",
+      "V. Narayanan",
+      "Kushal Singh"
+    ],
+    "correctIndex": 0,
+    "explanationHi": "राजस्थान के प्रथम मुख्य सचिव के. राधाकृष्णन (अप्रैल 1949) थे। श्रीमती कुशल सिंह राजस्थान की प्रथम महिला मुख्य सचिव थीं (2009)।",
+    "explanationEn": "K. Radhakrishnan became Rajasthan’s first Chief Secretary in April 1949; Kushal Singh was the first woman Chief Secretary (2009).",
+    "importantFactHi": "मुख्य सचिव की नियुक्ति मुख्यमंत्री द्वारा की जाती है और वह राज्य मंत्रिमंडल का सचिव होता है।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान प्रशासनिक सुधार रिपोर्ट",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "c08d9b794b4c5075f28eafc16f319d67615abf555947f097a6f8f7053d9368da"
+  },
+  {
+    "id": "mcq_eco_01",
+    "chapterId": "arthvyavastha",
+    "topicHi": "जनगणना 2011",
+    "topicEn": "Census 2011",
+    "questionHi": "जनगणना 2011 के अनुसार राजस्थान का कुल जनसंख्या घनत्व तथा लिंगानुपात क्रमशः कितना है?",
+    "questionEn": "According to Census 2011, what are Rajasthan’s population density and overall sex ratio respectively?",
+    "optionsHi": [
+      "200 व्यक्ति/वर्ग किमी व 928",
+      "165 व्यक्ति/वर्ग किमी व 921",
+      "210 व्यक्ति/वर्ग किमी व 943",
+      "200 व्यक्ति/वर्ग किमी व 918"
+    ],
+    "optionsEn": [
+      "200 persons/sq km & 928",
+      "165 persons/sq km & 921",
+      "210 persons/sq km & 943",
+      "200 persons/sq km & 918"
+    ],
+    "correctIndex": 0,
+    "explanationHi": "जनगणना 2011 के अनुसार राजस्थान की कुल जनसंख्या 6.85 करोड़, जनसंख्या घनत्व 200 व्यक्ति/वर्ग किमी, लिंगानुपात 928 (शिशु लिंगानुपात 888) और साक्षरता दर 66.1% है।",
+    "explanationEn": "Per Census 2011, Rajasthan’s population density is 200 per sq km, overall sex ratio is 928 (child sex ratio 888), and literacy is 66.1%.",
+    "importantFactHi": "सर्वाधिक जनघनत्व जयपुर (595) और न्यूनतम जैसलमेर (17) का है।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "जनगणना निदेशालय राजस्थान (2011)",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "3adda655ebc9cfbbf2b551b4a4a8fd6f9b23c80ee63cce95919ebc9e224c8bda"
+  },
+  {
+    "id": "mcq_eco_02",
+    "chapterId": "arthvyavastha",
+    "topicHi": "ऊर्जा संसाधन",
+    "topicEn": "Energy Resources",
+    "questionHi": "विश्व के सबसे बड़े सौर ऊर्जा पार्कों में शामिल \"भड़ला सोलर पार्क\" राजस्थान के किस क्षेत्र में स्थित है?",
+    "questionEn": "In which region of Rajasthan is \"Bhadla Solar Park\", one of the world’s largest solar parks, located?",
+    "optionsHi": [
+      "जैसलमेर",
+      "फलोदी (जोधपुर संभाग)",
+      "बाड़मेर",
+      "बीकानेर"
+    ],
+    "optionsEn": [
+      "Jaisalmer",
+      "Phalodi (Jodhpur division)",
+      "Barmer",
+      "Bikaner"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "2245 मेगावाट क्षमता वाला भड़ला सोलर पार्क फलोदी जिले (जोधपुर संभाग) में चार चरणों में विकसित किया गया है। राजस्थान सौर ऊर्जा स्थापित क्षमता में देश में प्रथम स्थान पर है।",
+    "explanationEn": "Bhadla Solar Park (2,245 MW capacity) is located in Phalodi (Jodhpur division) and anchors Rajasthan’s #1 national rank in solar capacity.",
+    "importantFactHi": "राजस्थान का प्रथम सुपर थर्मल पावर प्लांट सूरतगढ़ (श्रीगंगानगर) है।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RSSB CET",
+      "Patwar",
+      "RPSC RAS"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "राजस्थान आर्थिक समीक्षा एवं RRECL",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "0802165a8babb3b8032d877cecb4ea6998e4d5c87cd554ed58fa1c9b46345f3d"
+  },
+  {
+    "id": "mcq_eco_03",
+    "chapterId": "arthvyavastha",
+    "topicHi": "उद्योग एवं RIICO",
+    "topicEn": "Industries & RIICO",
+    "questionHi": "राजस्थान में औद्योगिक विकास को गति देने वाली शीर्ष संस्था RIICO की स्वतंत्र रूप से स्थापना किस वर्ष हुई?",
+    "questionEn": "In which year was RIICO independently established as the apex industrial development body of Rajasthan?",
+    "optionsHi": [
+      "1969",
+      "1980",
+      "1975",
+      "1991"
+    ],
+    "optionsEn": [
+      "1969",
+      "1980",
+      "1975",
+      "1991"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "1969 में RIMDC की स्थापना हुई थी; जनवरी 1980 में खनिज निगम (RSMDC) के पृथक होने के बाद \"रीको\" (RIICO) स्वतंत्र रूप से अस्तित्व में आया।",
+    "explanationEn": "RIMDC was split in January 1980 to form RIICO as an independent apex industrial infrastructure agency.",
+    "importantFactHi": "राजस्थान में प्रथम औद्योगिक नीति 1978 में भैरोंसिंह शेखावत सरकार के समय लागू हुई।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "Patwar",
+      "RSSB CET"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "लक्ष्मीनारायण नाथूरामका — राजस्थान की अर्थव्यवस्था",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "2f1d654582937fe027d3057043a97cfc3a393cf91c78f27c2eed4abcee7f45bb"
+  },
+  {
+    "id": "mcq_eco_04",
+    "chapterId": "arthvyavastha",
+    "topicHi": "तेल एवं प्राकृतिक गैस",
+    "topicEn": "Oil & Natural Gas",
+    "questionHi": "बाड़मेर-सांचौर बेसिन में स्थित \"मंगला\", \"भाग्यम\" और \"ऐश्वर्या\" क्षेत्र किस संसाधन के लिए प्रसिद्ध हैं?",
+    "questionEn": "What resource are the \"Mangala\", \"Bhagyam\", and \"Aishwarya\" fields in the Barmer-Sanchore basin famous for?",
+    "optionsHi": [
+      "लिग्नाइट कोयला",
+      "खनिज तेल (कच्चा तेल)",
+      "प्राकृतिक हीरा",
+      "जिप्सम"
+    ],
+    "optionsEn": [
+      "Lignite Coal",
+      "Crude Mineral Oil",
+      "Natural Diamond",
+      "Gypsum"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "बाड़मेर-सांचौर बेसिन में केयर्न एनर्जी (अब वेदांता) द्वारा खोजे गए मंगला (2004, उत्पादन 2009), भाग्यम और ऐश्वर्या प्रसिद्ध खनिज तेल क्षेत्र हैं। पचपदरा में HPCL राजस्थान रिफाइनरी निर्माणाधीन है।",
+    "explanationEn": "Mangala, Bhagyam, and Aishwarya in the Barmer-Sanchore basin are major crude oil fields discovered by Cairn Energy.",
+    "importantFactHi": "राजस्थान में पचपदरा रिफाइनरी में HPCL (74%) और राजस्थान सरकार (26%) की हिस्सेदारी है।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "Rajasthan Police",
+      "RSSB CET",
+      "Patwar"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "राजस्थान आर्थिक समीक्षा",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "e5fa57ce94d366d2c819557d089a5ef5dd5b56fbecd0ee5e438e5a295bcbb09c"
+  },
+  {
+    "id": "mcq_eco_05",
+    "chapterId": "arthvyavastha",
+    "topicHi": "कृषि एवं फसलें",
+    "topicEn": "Agriculture & Crops",
+    "questionHi": "राजस्थान देश में किन फसलों के उत्पादन में प्रथम स्थान (लगभग 45% से अधिक हिस्सेदारी) रखता है?",
+    "questionEn": "In which crops does Rajasthan hold the 1st rank nationally with major production share?",
+    "optionsHi": [
+      "चावल व कपास",
+      "बाजरा, सरसों व ग्वार",
+      "गन्ना व चाय",
+      "मूंगफली व नारियल"
+    ],
+    "optionsEn": [
+      "Rice & Cotton",
+      "Bajra, Mustard & Guar",
+      "Sugarcane & Tea",
+      "Groundnut & Coconut"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "राजस्थान भारत में बाजरा (Pearl Millet), सरसों (Rapeseed-Mustard), ग्वार और इसबगोल उत्पादन में प्रथम स्थान रखता है। इसी कारण इसे \"सरसों प्रदेश\" भी कहा जाता है।",
+    "explanationEn": "Rajasthan ranks first in India in the production of Bajra, Rapeseed-Mustard, Guar, and Isabgol.",
+    "importantFactHi": "राष्ट्रीय सरसों अनुसंधान केंद्र सेवर (भरतपुर) में स्थित है (स्थापना 1993)।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "Patwar",
+      "RSSB CET",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान कृषि विभाग / आर्थिक समीक्षा",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "51ed4a986eb863a00efc87541ce08993976796f504caffdad1bf0d2db28d8293"
+  },
+  {
+    "id": "mcq_eco_06",
+    "chapterId": "arthvyavastha",
+    "topicHi": "पशुधन एवं डेयरी",
+    "topicEn": "Livestock & Dairy",
+    "questionHi": "20वीं पशुगणना के अनुसार भारत में कुल पशुधन की दृष्टि से राजस्थान का कौन-सा स्थान है?",
+    "questionEn": "According to the 20th Livestock Census, what is Rajasthan’s rank in total livestock population in India?",
+    "optionsHi": [
+      "प्रथम",
+      "द्वितीय",
+      "तृतीय",
+      "चतुर्थ"
+    ],
+    "optionsEn": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "20वीं पशुगणना (2019) के अनुसार उत्तर प्रदेश के बाद राजस्थान 5.68 करोड़ पशुधन के साथ देश में द्वितीय स्थान पर है। बकरी, ऊँट व गधों की संख्या में राजस्थान प्रथम स्थान पर है।",
+    "explanationEn": "Per the 20th Livestock Census, Rajasthan ranks second in India in total livestock (56.8 million) after Uttar Pradesh, and first in goats and camels.",
+    "importantFactHi": "राजस्थान में केंद्रीय ऊन विकास बोर्ड जोधपुर और अविकानगर (टोंक) में केंद्रीय भेड़ एवं ऊन अनुसंधान संस्थान है।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RSSB CET",
+      "Patwar",
+      "RPSC RAS"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "पशुपालन विभाग राजस्थान",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "d4a61c2d5be26e54f48ae6b17788b870a6da5c68b546eee8f1b43976d814beeb"
+  },
+  {
+    "id": "mcq_eco_07",
+    "chapterId": "arthvyavastha",
+    "topicHi": "वित्तीय एवं पर्यटन योजनाएँ",
+    "topicEn": "Financial & Tourism Schemes",
+    "questionHi": "राजस्थान में पर्यटन को \"उद्योग का दर्जा\" किस समिति की सिफारिश पर 1989 में दिया गया?",
+    "questionEn": "On which committee’s recommendation was tourism granted \"Industry status\" in Rajasthan in 1989?",
+    "optionsHi": [
+      "मोहम्मद यूनुस समिति",
+      "शिवचरण माथुर समिति",
+      "विजय केलकर समिति",
+      "रंगराजन समिति"
+    ],
+    "optionsEn": [
+      "Mohammad Yunus Committee",
+      "Shivcharan Mathur Committee",
+      "Vijay Kelkar Committee",
+      "Rangarajan Committee"
+    ],
+    "correctIndex": 0,
+    "explanationHi": "1989 में मोहम्मद यूनुस समिति की सिफारिश पर राजस्थान भारत का पहला राज्य बना जिसने पर्यटन को उद्योग का दर्जा प्रदान किया।",
+    "explanationEn": "In 1989, on the Mohammad Yunus Committee’s recommendation, Rajasthan became the first Indian state to accord industry status to tourism.",
+    "importantFactHi": "RTDC (राजस्थान पर्यटन विकास निगम) की स्थापना 1978 (कार्य प्रारंभ 1979) में हुई।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "RPSC 1st Grade"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान आर्थिक समीक्षा",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "a6be238cdcb3f823411b80d9e0f911b4e28af4a52e2bc43adff1dbc3b650cb6b"
+  },
+  {
+    "id": "mcq_eco_08",
+    "chapterId": "arthvyavastha",
+    "topicHi": "प्रमुख विकास कार्यक्रम",
+    "topicEn": "Development Programmes",
+    "questionHi": "मरु विकास कार्यक्रम (DDP - Desert Development Programme) राजस्थान में किस वर्ष शुरू किया गया था?",
+    "questionEn": "In which year was the Desert Development Programme (DDP) launched in Rajasthan?",
+    "optionsHi": [
+      "1973-74",
+      "1977-78",
+      "1985-86",
+      "1994-95"
+    ],
+    "optionsEn": [
+      "1973-74",
+      "1977-78",
+      "1985-86",
+      "1994-95"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "मरु विकास कार्यक्रम (DDP) 1977-78 में राष्ट्रीय कृषि आयोग की सिफारिश पर शुरू हुआ, जबकि सूखा संभाव्य क्षेत्र कार्यक्रम (DPAP) 1974-75 में प्रारंभ किया गया।",
+    "explanationEn": "The Desert Development Programme (DDP) started in 1977-78 (whereas DPAP began in 1974-75).",
+    "importantFactHi": "एकीकृत बंजर भूमि विकास कार्यक्रम व DDP में केंद्र-राज्य का वित्तपोषण अनुपात 75:25 रहा है।",
+    "difficulty": "hard",
+    "examRelevance": [
+      "RPSC RAS",
+      "Patwar"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "लक्ष्मीनारायण नाथूरामका",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "6b180b034a750a7cd550667c29a593877d0eb7f621063214ebb6d8f63dfb6cdc"
+  },
+  {
+    "id": "mcq_eco_09",
+    "chapterId": "arthvyavastha",
+    "topicHi": "सड़क व परिवहन",
+    "topicEn": "Roads & Transport",
+    "questionHi": "राजस्थान में प्रथम रेलगाड़ी अप्रैल 1874 में किन दो स्टेशनों के मध्य चलाई गई थी?",
+    "questionEn": "Between which two stations did the first train in Rajasthan run in April 1874?",
+    "optionsHi": [
+      "जयपुर से अजमेर",
+      "आगरा फोर्ट से बांदीकुई",
+      "जोधपुर से मारवाड़ जंक्शन",
+      "भरतपुर से अलवर"
+    ],
+    "optionsEn": [
+      "Jaipur to Ajmer",
+      "Agra Fort to Bandikui",
+      "Jodhpur to Marwar Junction",
+      "Bharatpur to Alwar"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "जयपुर रियासत के समय राजपूताना-मालवा रेलवे के अंतर्गत राजस्थान की पहली रेलगाड़ी अप्रैल 1874 में आगरा फोर्ट से बांदीकुई (दौसा) के बीच चलाई गई थी।",
+    "explanationEn": "Rajasthan’s first railway line operated between Agra Fort and Bandikui (Dausa) in April 1874 under the Rajputana-Malwa Railway.",
+    "importantFactHi": "जयपुर मेट्रो की शुरुआत 3 जून 2015 को मानसरोवर से चांदपोल के मध्य हुई।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "Rajasthan Police",
+      "RSSB CET",
+      "Patwar"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान आर्थिक समीक्षा",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "f2f3c806288b3a7281a24f22f5f1ddddb73b9e28e0d0776e5509307f335dfb0a"
+  },
+  {
+    "id": "mcq_eco_10",
+    "chapterId": "arthvyavastha",
+    "topicHi": "गरीबी एवं कल्याण योजनाएँ",
+    "topicEn": "Welfare & Social Schemes",
+    "questionHi": "राजस्थान में मुख्यमंत्री निशुल्क दवा योजना का शुभारंभ कब किया गया था?",
+    "questionEn": "When was the Mukhyamantri Nishulk Dava Yojana launched in Rajasthan?",
+    "optionsHi": [
+      "2 अक्टूबर 2011",
+      "7 अप्रैल 2013",
+      "15 अगस्त 2014",
+      "1 मई 2021"
+    ],
+    "optionsEn": [
+      "2 October 2011",
+      "7 April 2013",
+      "15 August 2014",
+      "1 May 2021"
+    ],
+    "correctIndex": 0,
+    "explanationHi": "मुख्यमंत्री निशुल्क दवा योजना 2 अक्टूबर 2011 को प्रारंभ हुई, तथा मुख्यमंत्री निशुल्क जांच योजना 7 अप्रैल 2013 (विश्व स्वास्थ्य दिवस) को शुरू की गई।",
+    "explanationEn": "Mukhyamantri Nishulk Dava Yojana launched on 2 October 2011 (followed by Free Diagnostics on 7 April 2013).",
+    "importantFactHi": "इस योजना के संचालन हेतु RMSCL (राजस्थान मेडिकल सर्विसेज कॉर्पोरेशन) का गठन किया गया।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान चिकित्सा एवं स्वास्थ्य विभाग",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "1c89639675cdffb2921aba2cde86b2eed961dcd472cd92ab920ba3f6a142e664"
+  },
+  {
+    "id": "mcq_gk_01",
+    "chapterId": "samanya_gyan",
+    "topicHi": "राज्य प्रतीक चिह्न",
+    "topicEn": "State Symbols",
+    "questionHi": "राजस्थान के राज्य पुष्प \"रोहिड़ा\" (Tecomella undulata) तथा राज्य वृक्ष \"खेजड़ी\" को किस वर्ष राज्य प्रतीक घोषित किया गया?",
+    "questionEn": "In which year were \"Rohida\" (State Flower) and \"Khejri\" (State Tree) declared state symbols of Rajasthan?",
+    "optionsHi": [
+      "1956",
+      "1981",
+      "1983",
+      "1987"
+    ],
+    "optionsEn": [
+      "1956",
+      "1981",
+      "1983",
+      "1987"
+    ],
+    "correctIndex": 2,
+    "explanationHi": "31 अक्टूबर 1983 को खेजड़ी (Prosopis cineraria — राजस्थान का कल्पवृक्ष) को राज्य वृक्ष तथा रोहिड़ा (मरुशोभा) को राज्य पुष्प घोषित किया गया। गोडावण व चिंकारा 1981 में घोषित हुए थे।",
+    "explanationEn": "On 31 October 1983, Khejri and Rohida were declared State Tree and State Flower of Rajasthan (Godawan & Chinkara in 1981).",
+    "importantFactHi": "ऊँट को 30 जून 2014 (अधिसूचना सितंबर 2014) में पशुधन श्रेणी का राज्य पशु घोषित किया गया।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "REET",
+      "Rajasthan Police",
+      "RSSB CET",
+      "Grade 3 Teacher"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "RBSE राजस्थान अध्ययन",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "664a639aa6c8197568458d24fdeac1ce05ad831c302ce0142e9599ee38893b45"
+  },
+  {
+    "id": "mcq_gk_02",
+    "chapterId": "samanya_gyan",
+    "topicHi": "प्रमुख शोध संस्थान",
+    "topicEn": "Research Institutes",
+    "questionHi": "केंद्रीय शुष्क क्षेत्र अनुसंधान संस्थान (CAZRI) तथा शुष्क वन अनुसंधान संस्थान (AFRI) कहाँ स्थित हैं?",
+    "questionEn": "Where are the Central Arid Zone Research Institute (CAZRI) and Arid Forest Research Institute (AFRI) located?",
+    "optionsHi": [
+      "बीकानेर",
+      "जोधपुर",
+      "जैसलमेर",
+      "बाड़मेर"
+    ],
+    "optionsEn": [
+      "Bikaner",
+      "Jodhpur",
+      "Jaisalmer",
+      "Barmer"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "CAZRI (स्थापना 1959) और AFRI (स्थापना 1985/88) दोनों ही जोधपुर में स्थित हैं और मरुस्थलीकरण नियंत्रण एवं शुष्क कृषि शोध में कार्यरत हैं।",
+    "explanationEn": "Both CAZRI (1959) and AFRI are located in Jodhpur, leading research on arid ecosystems and desertification control.",
+    "importantFactHi": "राष्ट्रीय ऊँट अनुसंधान केंद्र जोहड़बीड़ (बीकानेर) में स्थित है।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RSSB CET",
+      "Patwar",
+      "Rajasthan Police",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "राजस्थान सामान्य ज्ञान मानक संदर्भ",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "8ddf18ec58488a6e238c3a90d9e7524d87fb1eae99f42072e7c90db9c649470f"
+  },
+  {
+    "id": "mcq_gk_03",
+    "chapterId": "samanya_gyan",
+    "topicHi": "प्रमुख व्यक्तित्व",
+    "topicEn": "Eminent Personalities",
+    "questionHi": "जयपुर फुट (कृत्रिम पैर) के जनक के रूप में किस विश्वविख्यात अस्थि रोग विशेषज्ञ को जाना जाता है?",
+    "questionEn": "Which renowned orthopaedic surgeon is known as the creator of the \"Jaipur Foot\"?",
+    "optionsHi": [
+      "डॉ. एस.आर. मेहता",
+      "डॉ. पी.के. सेठी",
+      "डॉ. अशोक पनगढ़िया",
+      "डॉ. कोमल कोठारी"
+    ],
+    "optionsEn": [
+      "Dr. S.R. Mehta",
+      "Dr. P.K. Sethi",
+      "Dr. Ashok Panagariya",
+      "Dr. Komal Kothari"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "डॉ. प्रमोद करण सेठी (पी.के. सेठी) ने शिल्पकार रामचंद्र शर्मा के साथ मिलकर 1969 में सवाई मानसिंह अस्पताल, जयपुर में \"जयपुर फुट\" का आविष्कार किया।",
+    "explanationEn": "Dr. P.K. Sethi, along with craftsman Ramchandra Sharma, invented the Jaipur Foot in 1969 at SMS Hospital, Jaipur.",
+    "importantFactHi": "डॉ. पी.के. सेठी को मैग्सेसे पुरस्कार (1981) तथा पद्मश्री से सम्मानित किया गया।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RSSB CET",
+      "Rajasthan Police",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान सुजस एवं सामान्य ज्ञान",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "86d828324e710a782452d7f672de56c82d368c75611bb11dcdaa0c6ee477284c"
+  },
+  {
+    "id": "mcq_gk_04",
+    "chapterId": "samanya_gyan",
+    "topicHi": "प्रमुख संस्थान व अकादमी",
+    "topicEn": "Cultural Academies",
+    "questionHi": "\"रूपायन संस्थान\" (बोरुंदा, जोधपुर) की स्थापना 1960 में राजस्थानी लोक कला व साहित्य के संरक्षण हेतु किसने की थी?",
+    "questionEn": "Who founded the \"Rupayan Sansthan\" (Borunda, Jodhpur) in 1960 to preserve Rajasthani folk art and literature?",
+    "optionsHi": [
+      "कोमल कोठारी एवं विजयदान देथा",
+      "देवीलाल सामर एवं कृपाल सिंह शेखावत",
+      "कन्हैयालाल सेठिया एवं सीताराम लालस",
+      "जगजीत सिंह एवं मेहदी हसन"
+    ],
+    "optionsEn": [
+      "Komal Kothari & Vijaydan Detha",
+      "Devilal Samar & Kripal Singh Shekhawat",
+      "Kanhaiyalal Sethia & Sitaram Lalas",
+      "Jagjit Singh & Mehdi Hasan"
+    ],
+    "correctIndex": 0,
+    "explanationHi": "पद्मश्री व पद्मभूषण से सम्मानित कोमल कोठारी तथा प्रसिद्ध कथाकार विजयदान देथा (\"बिज्जी\") ने 1960 में बोरुंदा में रूपायन संस्थान की स्थापना की।",
+    "explanationEn": "Komal Kothari and eminent writer Vijaydan Detha (\"Bijji\") established Rupayan Sansthan at Borunda in 1960.",
+    "importantFactHi": "भारतीय लोक कला मंडल (उदयपुर) की स्थापना 1952 में देवीलाल सामर ने की थी।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RPSC 1st Grade",
+      "Grade 3 Teacher"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "राजस्थान कला-संस्कृति संदर्भ",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "e379fbe039d6dbd276e25c3727d8c061b874310b2464e14bb34f2ea780d16660"
+  },
+  {
+    "id": "mcq_gk_05",
+    "chapterId": "samanya_gyan",
+    "topicHi": "खेल एवं पुरस्कार",
+    "topicEn": "Sports & Awards",
+    "questionHi": "राजस्थान सरकार द्वारा खेलों के क्षेत्र में उत्कृष्ट प्रदर्शन हेतु प्रदान किया जाने वाला सर्वोच्च राजकीय खेल पुरस्कार कौन-सा है?",
+    "questionEn": "Which is the highest state-level sports award conferred by the Government of Rajasthan?",
+    "optionsHi": [
+      "गुरु वशिष्ठ पुरस्कार",
+      "महाराणा प्रताप पुरस्कार",
+      "राजीव गांधी खेल रत्न",
+      "वीर दुर्गादास पुरस्कार"
+    ],
+    "optionsEn": [
+      "Guru Vashistha Award",
+      "Maharana Pratap Award",
+      "Rajiv Gandhi Khel Ratna",
+      "Veer Durgadas Award"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "राजस्थान में खिलाड़ियों को 1982-83 से \"महाराणा प्रताप पुरस्कार\" (सर्वोच्च राजकीय खिलाड़ी पुरस्कार) तथा प्रशिक्षकों को 1985-86 से \"गुरु वशिष्ठ पुरस्कार\" दिया जाता है।",
+    "explanationEn": "The Maharana Pratap Award (instituted 1982-83) is Rajasthan’s highest sports award for athletes, while Guru Vashistha Award is for coaches.",
+    "importantFactHi": "राजस्थान का राज्य खेल \"बास्केटबॉल\" (घोषित 1948) है।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "Rajasthan Police",
+      "RSSB CET",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान राज्य क्रीड़ा परिषद",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "d23dc80713acb7bd924dd95d1dc412b57d26f7183784a79776901d52dfa6355c"
+  },
+  {
+    "id": "mcq_gk_06",
+    "chapterId": "samanya_gyan",
+    "topicHi": "प्रथम एवं विशिष्ट तथ्य",
+    "topicEn": "Firsts & Key Facts",
+    "questionHi": "पद्मश्री एवं पद्मविभूषण प्राप्त करने वाली राजस्थान की प्रथम महिला (सामाजिक कार्यकर्ता) कौन थीं?",
+    "questionEn": "Who was the first woman from Rajasthan to receive both the Padma Shri and Padma Vibhushan?",
+    "optionsHi": [
+      "रतन शास्त्री",
+      "जानकी देवी बजाज",
+      "अंजना देवी चौधरी",
+      "नारायणी देवी वर्मा"
+    ],
+    "optionsEn": [
+      "Ratan Shastri",
+      "Janaki Devi Bajaj",
+      "Anjana Devi Chaudhary",
+      "Narayani Devi Verma"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "जमनालाल बजाज की धर्मपत्नी जानकी देवी बजाज को 1956 में पद्मविभूषण से सम्मानित किया गया था। वहीं रतन शास्त्री राजस्थान की प्रथम पद्मश्री व पद्मभूषण प्राप्तकर्ता महिला हैं।",
+    "explanationEn": "Janaki Devi Bajaj received the Padma Vibhushan in 1956 (while Ratan Shastri was the first woman from Rajasthan to receive Padma Shri and Padma Bhushan).",
+    "importantFactHi": "राजस्थान रत्न राज्य का सर्वोच्च नागरिक सम्मान है, जिसकी शुरुआत 2012 में हुई।",
+    "difficulty": "hard",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET"
+    ],
+    "pyqFrequencyWeight": 3,
+    "version": 1,
+    "sourceBook": "राजस्थान सामान्य ज्ञान कोश",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "e06c7efdd5f904105f87b7dc83f93ba6976f75283543e01b583c0cc855136ee6"
+  },
+  {
+    "id": "mcq_gk_07",
+    "chapterId": "samanya_gyan",
+    "topicHi": "पर्यावरण व जल संरक्षण",
+    "topicEn": "Environment & Water Conservation",
+    "questionHi": "\"जल पुरुष\" (Waterman of India) के नाम से प्रसिद्ध राजेंद्र सिंह किस संगठन के माध्यम से अलवर क्षेत्र में जोहड़ पुनर्जीवन से जुड़े हैं?",
+    "questionEn": "Through which organization did Rajendra Singh (\"Waterman of India\") lead traditional johad water revival in Alwar?",
+    "optionsHi": [
+      "तरुण भारत संघ",
+      "बरेफुट कॉलेज",
+      "सेवा मंदिर",
+      "उरमूल ट्रस्ट"
+    ],
+    "optionsEn": [
+      "Tarun Bharat Sangh",
+      "Barefoot College",
+      "Seva Mandir",
+      "Urmul Trust"
+    ],
+    "correctIndex": 0,
+    "explanationHi": "राजेंद्र सिंह ने \"तरुण भारत संघ\" (भीकमपुरा, अलवर) के माध्यम से परंपरागत जोहड़ प्रणाली को पुनर्जीवित कर अरवरी व रूपारेल जैसी नदियों को सदानीरा बनाया। उन्हें 2001 में रेमन मैग्सेसे पुरस्कार मिला।",
+    "explanationEn": "Rajendra Singh led community johad revival via Tarun Bharat Sangh in Alwar, earning the 2001 Ramon Magsaysay Award.",
+    "importantFactHi": "तिलोनिया (अजमेर) में बंकर रॉय द्वारा \"बेयरफुट कॉलेज\" की स्थापना की गई।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "RPSC RAS",
+      "Patwar",
+      "REET"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "RBSE पर्यावरण व राजस्थान अध्ययन",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "ccd46fd8e6f0d97b922c6fb94a840f97caae63096048304c2cf422ae78b94fd8"
+  },
+  {
+    "id": "mcq_gk_08",
+    "chapterId": "samanya_gyan",
+    "topicHi": "राज्य भाषा एवं साहित्य संस्थान",
+    "topicEn": "Language & Literary Institutions",
+    "questionHi": "राजस्थान साहित्य अकादमी (उदयपुर) द्वारा प्रतिवर्ष दिया जाने वाला सर्वोच्च पुरस्कार कौन-सा है?",
+    "questionEn": "Which is the highest annual literary award presented by the Rajasthan Sahitya Akademi (Udaipur)?",
+    "optionsHi": [
+      "सूर्यमल्ल मीसण शिखर पुरस्कार",
+      "मीरा पुरस्कार",
+      "माघ पुरस्कार",
+      "कन्हैयालाल सेठिया पुरस्कार"
+    ],
+    "optionsEn": [
+      "Suryamall Misran Shikhar Puraskar",
+      "Meera Puraskar",
+      "Magha Puraskar",
+      "Kanhaiyalal Sethia Puraskar"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "राजस्थान साहित्य अकादमी (उदयपुर, स्थापना 1958) का सर्वोच्च सम्मान \"मीरा पुरस्कार\" है और इसकी मासिक पत्रिका \"मधुमती\" है। सूर्यमल्ल मीसण पुरस्कार राजस्थानी भाषा, साहित्य एवं संस्कृति अकादमी (बीकानेर) देती है।",
+    "explanationEn": "Meera Puraskar is the highest award of Rajasthan Sahitya Akademi (Udaipur, est. 1958), which publishes \"Madhumati\".",
+    "importantFactHi": "राजस्थानी भाषा की अकादमी बीकानेर में स्थित है जिसकी पत्रिका \"जागती जोत\" है।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC 1st Grade",
+      "Grade 3 Teacher",
+      "RPSC RAS"
+    ],
+    "pyqFrequencyWeight": 5,
+    "version": 1,
+    "sourceBook": "राजस्थान संस्कृति विभाग",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "59c3658ac4cf36a28bdfb5180a91c20f1ba191277b9d976415aa5a6e828d5314"
+  },
+  {
+    "id": "mcq_gk_09",
+    "chapterId": "samanya_gyan",
+    "topicHi": "प्रमुख उपनाम एवं नगर",
+    "topicEn": "Sobriquets & Heritage Cities",
+    "questionHi": "राजस्थान के किस ऐतिहासिक नगर को \"सौ द्वीपों का शहर\" तथा \"आदिवासियों का प्रवेश द्वार\" कहा जाता है?",
+    "questionEn": "Which historic city of Rajasthan is known as the \"City of a Hundred Islands\"?",
+    "optionsHi": [
+      "उदयपुर",
+      "बांसवाड़ा",
+      "झालावाड़",
+      "कोटा"
+    ],
+    "optionsEn": [
+      "Udaipur",
+      "Banswara",
+      "Jhalawar",
+      "Kota"
+    ],
+    "correctIndex": 1,
+    "explanationHi": "माही नदी के प्रवाह क्षेत्र और अनेक छोटे टापुओं के कारण बांसवाड़ा को \"सौ द्वीपों का शहर\" कहा जाता है। बूंदी को \"छोटी काशी / बावड़ियों का शहर\" और झालावाड़ को \"राजस्थान का नागपुर\" कहते हैं।",
+    "explanationEn": "Banswara is called the \"City of a Hundred Islands\" due to the numerous islands formed in the Mahi river basin.",
+    "importantFactHi": "भीलवाड़ा को राजस्थान की \"वस्त्र नगरी / मैनचेस्टर\" और जोधपुर को \"सूर्य नगरी / नीला शहर\" कहा जाता है।",
+    "difficulty": "easy",
+    "examRelevance": [
+      "Rajasthan Police",
+      "REET",
+      "RSSB CET"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "RBSE राजस्थान अध्ययन",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "0e8d07093c8bd0391863a34cdd5e622c1ec28134a6d1b1713987f72e5784d644"
+  },
+  {
+    "id": "mcq_gk_10",
+    "chapterId": "samanya_gyan",
+    "topicHi": "विरासत एवं अभिलेखागार",
+    "topicEn": "Archives & Museums",
+    "questionHi": "राजस्थान राज्य अभिलेखागार (Rajasthan State Archives) का मुख्यालय कहाँ स्थित है?",
+    "questionEn": "Where is the headquarters of the Rajasthan State Archives located?",
+    "optionsHi": [
+      "जयपुर",
+      "उदयपुर",
+      "बीकानेर",
+      "जोधपुर"
+    ],
+    "optionsEn": [
+      "Jaipur",
+      "Udaipur",
+      "Bikaner",
+      "Jodhpur"
+    ],
+    "correctIndex": 2,
+    "explanationHi": "राजस्थान राज्य अभिलेखागार की स्थापना 1955 में जयपुर में हुई थी, जिसे 1960 में बीकानेर स्थानांतरित किया गया। यहाँ मुगल-राजपूत कालीन करोड़ों ऐतिहासिक दस्तावेज संरक्षित हैं।",
+    "explanationEn": "Established in 1955 in Jaipur and shifted to Bikaner in 1960, Rajasthan State Archives preserves historic Mughal and Rajput state records.",
+    "importantFactHi": "अरबी-फारसी शोध संस्थान टोंक में तथा प्राच्य विद्या प्रतिष्ठान जोधपुर में स्थित है।",
+    "difficulty": "medium",
+    "examRelevance": [
+      "RPSC RAS",
+      "RSSB CET",
+      "Patwar"
+    ],
+    "pyqFrequencyWeight": 4,
+    "version": 1,
+    "sourceBook": "राजस्थान कला एवं संस्कृति विभाग",
+    "status": "APPROVED",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "stemHash": "4d59f118ad110816e86a6c260ad40199bc46fdb097952f075341d28a325200b7"
+  }
+]
